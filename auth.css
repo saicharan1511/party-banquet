@@ -1,0 +1,413 @@
+/* Aurelia Banquets: Login / Sign Up styles. Load AFTER index.css (reuses its tokens). */
+.auth-body {
+    min-block-size: 100svh
+}
+
+/* Top-right tools (physical right so they stay top-right in RTL too) */
+.auth-tools {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 50;
+    display: flex;
+    gap: .5rem
+}
+
+.auth-tools .icon-btn {
+    border-color: var(--primary)
+}
+
+.auth-tools .icon-btn:hover,
+.auth-tools .icon-btn:focus-visible {
+    background: var(--secondary);
+    border-color: var(--secondary);
+    color: var(--on-secondary)
+}
+
+.auth {
+    display: grid;
+    min-block-size: 100svh
+}
+
+@media (min-width: 62rem) {
+    .auth {
+        grid-template-columns: 1.05fr 1fr
+    }
+}
+
+/* Brand panel */
+.auth__brand {
+    position: relative;
+    display: none;
+    isolation: isolate;
+    overflow: hidden;
+    color: #fff;
+    align-items: flex-end;
+    padding: clamp(2.5rem, 5vw, 4.5rem)
+}
+
+@media (min-width: 62rem) {
+    .auth__brand {
+        display: flex
+    }
+}
+
+.auth__brand>img {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    z-index: -2
+}
+
+.auth__brand::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to top, rgb(19 39 66/.94) 20%, rgb(19 39 66/.55) 65%, rgb(19 39 66/.3))
+}
+
+.auth__brand-copy {
+    max-inline-size: 32rem
+}
+
+.auth__brand .title {
+    font-size: clamp(2rem, 3.4vw, 3rem)
+}
+
+.auth__brand .title em {
+    color: var(--gold)
+}
+
+.auth__brand .lead {
+    color: #dfe6f2
+}
+
+.auth__points {
+    display: grid;
+    gap: .8rem;
+    margin-block-start: 2rem;
+    font-size: .95rem
+}
+
+.auth__points li {
+    display: flex;
+    align-items: center;
+    gap: .75rem
+}
+
+.auth__points .icon {
+    inline-size: 2.4rem;
+    block-size: 2.4rem;
+    padding: .6rem;
+    border-radius: 50%;
+    background: rgb(241 208 138/.16);
+    color: var(--gold)
+}
+
+/* Form side */
+.auth__main {
+    display: grid;
+    place-items: center;
+    background: var(--surface);
+    padding: 5rem 1.25rem 2.5rem
+}
+
+@media (min-width: 62rem) {
+    .auth__main {
+        padding-inline: 2.5rem
+    }
+}
+
+.auth-card {
+    inline-size: min(100%, 28rem);
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: calc(var(--radius) * 1.5);
+    box-shadow: var(--shadow);
+    padding: clamp(1.5rem, 4vw, 2.5rem)
+}
+
+.auth-card__logo {
+    justify-content: center;
+    margin-block-end: 1.5rem
+}
+
+.auth-card__logo .logo__copy {
+    text-align: start
+}
+
+.auth-card__head {
+    text-align: center;
+    margin-block-end: 1.75rem
+}
+
+.auth-card__head h1 {
+    font-size: clamp(1.6rem, 3vw, 1.95rem)
+}
+
+.auth-card__head p {
+    color: var(--muted);
+    margin-block-start: .5rem;
+    font-size: .95rem
+}
+
+/* Fields: vertical, full width */
+.auth-form {
+    display: grid;
+    gap: 1.1rem
+}
+
+.field {
+    display: grid;
+    gap: .4rem
+}
+
+.field label {
+    font-size: .88rem;
+    font-weight: 600
+}
+
+.input {
+    position: relative;
+    display: flex;
+    align-items: center
+}
+
+.input>.icon {
+    position: absolute;
+    inset-inline-start: .95rem;
+    color: var(--muted);
+    inline-size: 1.1rem;
+    block-size: 1.1rem;
+    pointer-events: none
+}
+
+.input input {
+    inline-size: 100%;
+    block-size: 3rem;
+    padding-inline: 2.75rem 3rem;
+    font: inherit;
+    color: var(--text);
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    transition: border-color .2s, box-shadow .2s
+}
+
+.input input::placeholder {
+    color: var(--muted);
+    opacity: .75
+}
+
+.input input:hover {
+    border-color: var(--muted)
+}
+
+.input input:focus {
+    outline: 0;
+    border-color: var(--gold-text);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 45%, transparent)
+}
+
+.field.is-invalid input {
+    border-color: var(--bad)
+}
+
+.field__err {
+    min-block-size: 0;
+    color: var(--bad);
+    font-size: .82rem
+}
+
+.field__err:empty {
+    display: none
+}
+
+[data-theme="dark"] .field__err {
+    color: #ff8585
+}
+
+.input__eye {
+    position: absolute;
+    inset-inline-end: .35rem;
+    inline-size: 2.4rem;
+    block-size: 2.4rem;
+    display: grid;
+    place-items: center;
+    background: none;
+    border: 0;
+    border-radius: 50%;
+    color: var(--muted)
+}
+
+.input__eye:hover {
+    color: var(--text);
+    background: var(--surface)
+}
+
+.input__eye .icon {
+    position: static;
+    pointer-events: none
+}
+
+.input__eye .icon--hide,
+.input__eye[aria-pressed="true"] .icon--show {
+    display: none
+}
+
+.input__eye[aria-pressed="true"] .icon--hide {
+    display: block
+}
+
+/* Remember me + Forgot password: same line */
+.auth-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    font-size: .9rem
+}
+
+.check {
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    cursor: pointer;
+    white-space: nowrap
+}
+
+.check input {
+    position: absolute;
+    opacity: 0;
+    inline-size: 1px;
+    block-size: 1px
+}
+
+.check__box {
+    inline-size: 1.15rem;
+    block-size: 1.15rem;
+    display: grid;
+    place-items: center;
+    border: 1.5px solid var(--muted);
+    border-radius: 5px;
+    color: transparent;
+    transition: .2s
+}
+
+.check__box .icon {
+    inline-size: .8rem;
+    block-size: .8rem;
+    stroke-width: 3
+}
+
+.check input:checked+.check__box {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--on-primary)
+}
+
+.check input:focus-visible+.check__box {
+    outline: 3px solid var(--gold-text);
+    outline-offset: 2px
+}
+
+.auth-link {
+    font-weight: 600;
+    color: var(--gold-text);
+    white-space: nowrap
+}
+
+.auth-link:hover {
+    text-decoration: underline
+}
+
+/* CTA: same width and height as inputs */
+.auth-btn {
+    inline-size: 100%;
+    block-size: 3rem;
+    border: 2px solid var(--primary);
+    border-radius: 12px;
+    background: var(--primary);
+    color: var(--on-primary);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: transform .2s, box-shadow .2s, opacity .2s
+}
+
+.auth-btn:hover {
+    box-shadow: var(--shadow);
+    transform: translateY(-1px)
+}
+
+.auth-btn:active {
+    transform: scale(.98)
+}
+
+.auth-btn[aria-busy="true"] {
+    opacity: .7;
+    pointer-events: none
+}
+
+/* Social */
+.auth-or {
+    display: flex;
+    align-items: center;
+    gap: .9rem;
+    margin-block: 1.5rem 1.1rem;
+    color: var(--muted);
+    font-size: .85rem
+}
+
+.auth-or::before,
+.auth-or::after {
+    content: "";
+    flex: 1;
+    block-size: 1px;
+    background: var(--line)
+}
+
+.social-login {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .6rem
+}
+
+.social-btn {
+    block-size: 3rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    font-size: .88rem;
+    font-weight: 600;
+    transition: background-color .2s, border-color .2s
+}
+
+.social-btn:hover {
+    background: var(--surface);
+    border-color: var(--muted)
+}
+
+.social-btn svg {
+    inline-size: 1.2rem;
+    block-size: 1.2rem;
+    flex: none
+}
+
+@media (max-width: 26rem) {
+    .social-login {
+        grid-template-columns: 1fr
+    }
+}
+
+.auth-switch {
+    margin-block-start: 1.5rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: .92rem
+}

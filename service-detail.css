@@ -1,0 +1,266 @@
+/* Service detail page: loads AFTER index.css */
+
+/* Hero: full-width image band with an overlapping info card (unique layout) */
+.dhero__img {
+    position: relative;
+    block-size: clamp(17rem, 38vw, 27rem);
+    background: var(--surface)
+}
+
+.dhero__img img {
+    inline-size: 100%;
+    block-size: 100%
+}
+
+.dhero__img::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgb(10 21 37/.45), transparent 45%)
+}
+
+.dhero__card {
+    position: relative;
+    z-index: 2;
+    margin-block-start: -5rem;
+    display: grid;
+    gap: 2rem;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: calc(var(--radius)*1.5);
+    box-shadow: var(--shadow)
+}
+
+@media(min-width:60rem) {
+    .dhero__card {
+        grid-template-columns: 1.5fr 1fr;
+        align-items: center
+    }
+}
+
+.dhero__badge {
+    position: static;
+    display: inline-block;
+    margin-block-end: 1rem
+}
+
+.dhero .title {
+    font-size: clamp(2.2rem, 4.6vw, 3.4rem)
+}
+
+.dhero .btn-row {
+    margin-block-start: 1.5rem
+}
+
+.dfacts {
+    margin: 0;
+    display: grid;
+    gap: 0;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    overflow: hidden
+}
+
+.dfacts>div {
+    padding: 1rem 1.4rem;
+    border-block-end: 1px solid var(--line)
+}
+
+.dfacts>div:last-child {
+    border: 0
+}
+
+.dfacts dt {
+    font-size: .75rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--gold-text)
+}
+
+.dfacts dd {
+    margin: .25rem 0 0;
+    font: 600 1.45rem var(--font-head)
+}
+
+.dfacts small {
+    font: 400 .85rem var(--font-body);
+    color: var(--muted)
+}
+
+/* Overview list */
+.dlist {
+    display: grid;
+    gap: 1rem
+}
+
+.dlist li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.1rem 1.4rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-inline-start: 4px solid var(--gold);
+    border-radius: var(--radius);
+    font-weight: 500
+}
+
+.dlist .icon {
+    color: var(--gold-text)
+}
+
+/* Why choose */
+.dwhy {
+    padding: 1.75rem;
+    gap: .8rem
+}
+
+.dwhy__num {
+    inline-size: 3rem;
+    block-size: 3rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--navy);
+    color: var(--gold);
+    font: 600 1.15rem var(--font-head);
+    transition: .3s
+}
+
+.dwhy:hover .dwhy__num {
+    background: var(--gold);
+    color: var(--navy)
+}
+
+.dwhy h3 {
+    font-size: 1.25rem
+}
+
+.dwhy p {
+    color: var(--muted);
+    font-size: .95rem
+}
+
+/* Pricing: plan cards, badges and buttons are inherited from index.css (Home 1) */
+
+/* FAQ: numbered rows */
+.dfaq-wrap {
+    display: grid;
+    gap: 2.5rem;
+    max-inline-size: 56rem
+}
+
+.dfaq {
+    border-block-start: 1px solid var(--line)
+}
+
+.dfaq__item {
+    border-block-end: 1px solid var(--line)
+}
+
+.dfaq__item h3 {
+    font: inherit
+}
+
+.dfaq__q {
+    inline-size: 100%;
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.4rem .25rem;
+    background: none;
+    border: 0;
+    text-align: start;
+    font: 600 1.1rem var(--font-head);
+    color: var(--text)
+}
+
+.dfaq__q>span:nth-child(2) {
+    flex: 1
+}
+
+.dfaq__n {
+    font: 600 .95rem var(--font-body);
+    color: var(--gold-text);
+    letter-spacing: .1em
+}
+
+.dfaq__q .icon {
+    transition: transform .3s;
+    color: var(--gold-text)
+}
+
+.dfaq__item.is-open .dfaq__q .icon {
+    transform: rotate(45deg)
+}
+
+.dfaq__a {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows .35s
+}
+
+.dfaq__a>p {
+    overflow: hidden;
+    color: var(--muted);
+    padding-inline-start: 3.1rem
+}
+
+.dfaq__item.is-open .dfaq__a {
+    grid-template-rows: 1fr
+}
+
+.dfaq__item.is-open .dfaq__a>p {
+    padding-block-end: 1.4rem
+}
+
+/* CTA: horizontal reservation bar (different from Home, Packages and Services CTAs) */
+.dcta {
+    display: grid;
+    gap: 1.5rem;
+    align-items: center;
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-inline-start: 8px solid var(--gold);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow)
+}
+
+@media(min-width:60rem) {
+    .dcta {
+        grid-template-columns: auto 1fr auto
+    }
+}
+
+.dcta__price {
+    display: grid;
+    justify-items: center;
+    padding: 1rem 1.75rem;
+    background: var(--navy);
+    color: #fff;
+    border-radius: var(--radius);
+    text-align: center
+}
+
+.dcta__price small,
+.dcta__price span {
+    font-size: .82rem;
+    color: #cdd6e6
+}
+
+.dcta__price strong {
+    font: 600 2rem var(--font-head);
+    color: var(--gold)
+}
+
+.dcta .title {
+    font-size: clamp(1.5rem, 3vw, 2.2rem)
+}
+
+.dcta .lead {
+    margin-block-start: .5rem
+}

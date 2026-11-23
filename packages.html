@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Packages | Aurelia Banquets | Silver, Gold & Platinum Event Plans</title>
+    <meta name="description"
+        content="Compare Aurelia Banquets packages: Silver, Gold and Platinum plans for weddings, receptions, birthdays and corporate events. Estimate your cost and book your date.">
+    <link rel="canonical" href="https://www.example.com/packages.html">
+    <meta property="og:title" content="Packages | Aurelia Banquets">
+    <meta property="og:description" content="Simple plans, generous value. Compare Silver, Gold and Platinum.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="packages.css">
+</head>
+
+<body>
+    <!-- Icon sprite -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="i-logo" viewBox="0 0 24 24">
+                <path d="M3 18h18M5 18V9l3.5 3L12 5l3.5 7L19 9v9" />
+            </symbol>
+            <symbol id="i-moon" viewBox="0 0 24 24">
+                <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+            </symbol>
+            <symbol id="i-rtl" viewBox="0 0 24 24">
+                <path d="M4 7h15m-4-4 4 4-4 4M20 17H5m4-4-4 4 4 4" />
+            </symbol>
+            <symbol id="i-menu" viewBox="0 0 24 24">
+                <path d="M4 6h16M4 12h16M4 18h16" />
+            </symbol>
+            <symbol id="i-x" viewBox="0 0 24 24">
+                <path d="M6 6l12 12M18 6L6 18" />
+            </symbol>
+            <symbol id="i-chev" viewBox="0 0 24 24">
+                <path d="m6 9 6 6 6-6" />
+            </symbol>
+            <symbol id="i-arrow" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+            </symbol>
+            <symbol id="i-left" viewBox="0 0 24 24">
+                <path d="m15 6-6 6 6 6" />
+            </symbol>
+            <symbol id="i-right" viewBox="0 0 24 24">
+                <path d="m9 6 6 6-6 6" />
+            </symbol>
+            <symbol id="i-check" viewBox="0 0 24 24">
+                <path d="m5 12 5 5 9-10" />
+            </symbol>
+            <symbol id="i-star" viewBox="0 0 24 24">
+                <path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" />
+            </symbol>
+            <symbol id="i-car" viewBox="0 0 24 24">
+                <path d="M5 16v-5l2-5h10l2 5v5M3 16h18M7.5 13h.01M16.5 13h.01" />
+            </symbol>
+            <symbol id="i-food" viewBox="0 0 24 24">
+                <path d="M6 3v8M10 3v8M6 7h4M8 11v10M17 3c-2 2-2 6 0 8v10" />
+            </symbol>
+            <symbol id="i-heart" viewBox="0 0 24 24">
+                <path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z" />
+            </symbol>
+            <symbol id="i-zap" viewBox="0 0 24 24">
+                <path d="M13 2 4 14h7l-1 8 9-12h-7z" />
+            </symbol>
+            <symbol id="i-flower" viewBox="0 0 24 24">
+                <path d="M12 22v-9M12 13a4 4 0 0 1-4-6 4 4 0 0 1 8 0 4 4 0 0 1-4 6z" />
+            </symbol>
+            <symbol id="i-music" viewBox="0 0 24 24">
+                <path d="M9 18V5l12-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM21 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
+            </symbol>
+            <symbol id="i-camera" viewBox="0 0 24 24">
+                <path d="M4 8h3l2-3h6l2 3h3v11H4zM12 17a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z" />
+            </symbol>
+            <symbol id="i-key" viewBox="0 0 24 24">
+                <path d="M15 9a4 4 0 1 0-3.5 4L11 15H9v2H7v2H4v-3l7.5-7.5M16 7h.01" />
+            </symbol>
+            <symbol id="i-fb" viewBox="0 0 24 24">
+                <path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z" />
+            </symbol>
+            <symbol id="i-ig" viewBox="0 0 24 24">
+                <rect x="4" y="4" width="16" height="16" rx="5" />
+                <circle cx="12" cy="12" r="3.5" />
+                <path d="M17 7h.01" />
+            </symbol>
+            <symbol id="i-yt" viewBox="0 0 24 24">
+                <rect x="3" y="6" width="18" height="12" rx="4" />
+                <path d="m10 9 5 3-5 3z" />
+            </symbol>
+            <symbol id="i-tw" viewBox="0 0 24 24">
+                <path d="M4 4l16 16M20 4 4 20" />
+            </symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z" />
+                <circle cx="12" cy="10" r="2.5" />
+            </symbol>
+            <symbol id="i-phone" viewBox="0 0 24 24">
+                <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.8 2.1z" />
+            </symbol>
+            <symbol id="i-mail" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+            </symbol>
+            <symbol id="i-up" viewBox="0 0 24 24">
+                <path d="M12 19V5m-7 7 7-7 7 7" />
+            </symbol>
+        </defs>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header (same as home; "Packages" is the current page) -->
+    <header class="header" id="top">
+        <div class="container header__inner">
+            <a class="logo" href="index.html" aria-label="Aurelia Banquets home"><img class="logo__img" src="logo.png" alt="" width="400" height="324"><span class="logo__copy"><span>Aurelia <em>Banquets</em></span><small>Weddings · Events · Celebrations</small></span></a>
+            <nav class="nav" aria-label="Main">
+                <div class="dropdown">
+                    <button class="nav__link" aria-expanded="false" aria-haspopup="true">Home <svg class="icon">
+                            <use href="#i-chev" />
+                        </svg></button>
+                    <div class="dropdown__menu">
+                        <a class="dropdown__item" href="index.html">Home 1 – Classic</a>
+                        <a class="dropdown__item" href="home-2.html">Home 2 – Premium</a>
+                    </div>
+                </div>
+                <a class="nav__link" href="about.html">About</a>
+                <a class="nav__link" href="halls.html">Halls</a>
+                <a class="nav__link nav__link--current" href="packages.html" aria-current="page">Packages</a>
+                <a class="nav__link" href="service.html">Services</a>
+                <a class="nav__link" href="gallery.html">Gallery</a>
+                <a class="nav__link" href="contact.html">Contact</a>
+                <a class="nav__link" href="dashboard.html">Dashboard</a>
+            </nav>
+            <div class="header__tools">
+                <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode"><svg class="icon">
+                        <use href="#i-moon" />
+                    </svg></button>
+                <button class="icon-btn" data-rtl-toggle aria-label="Toggle right-to-left layout"><svg class="icon">
+                        <use href="#i-rtl" />
+                    </svg></button>
+                <a class="btn btn--primary header__cta" href="login.html">Login</a>
+                <button class="icon-btn burger" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="mobile-menu"><svg class="icon icon--open">
+                        <use href="#i-menu" />
+                    </svg><svg class="icon icon--close">
+                        <use href="#i-x" />
+                    </svg></button>
+            </div>
+        </div>
+        <nav class="mobile" id="mobile-menu" aria-label="Mobile">
+            <button class="mobile__acc" aria-expanded="false">Home <svg class="icon">
+                    <use href="#i-chev" />
+                </svg></button>
+            <div class="mobile__sub"><a href="index.html">Home 1 – Classic</a><a
+                    href="home-2.html">Home 2 – Premium</a></div>
+            <a href="about.html">About</a><a href="halls.html">Halls</a><a href="packages.html" aria-current="page">Packages</a><a
+                href="service.html">Services</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a
+                href="dashboard.html">Dashboard</a>
+            <a class="btn btn--primary" href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- 1. Hero (split layout) -->
+        <section class="phero" aria-labelledby="pk-hero-title">
+            <div class="phero__copy">
+                <span class="eyebrow" style="--i:0">Packages &amp; Pricing</span>
+                <h1 class="title" id="pk-hero-title" style="--i:1">Pick a package. <em>We'll perfect the rest.</em>
+                </h1>
+                <p class="lead" style="--i:2">Three thoughtfully built plans with venue hire, tables, linen and a
+                    dedicated coordinator included, so you can plan with clarity and celebrate with ease.</p>
+                <div class="btn-row" style="--i:3"><a class="btn btn--primary" href="#plans">Explore Packages</a><a
+                        class="btn btn--secondary" href="#compare">Compare Plans</a></div>
+                <ul class="phero__plans" style="--i:4" aria-label="Starting prices">
+                    <li><a href="#plans"><span>Silver</span><strong>$2,500</strong></a></li>
+                    <li><a href="#plans"><span>Gold</span><strong>$5,200</strong></a></li>
+                    <li><a href="#plans"><span>Platinum</span><strong>$9,800</strong></a></li>
+                </ul>
+            </div>
+            <div class="phero__visual">
+                <div class="phero__arch">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=80"
+                        alt="Elegant wedding table styled with flowers and candlelight" width="1100" height="1400">
+                </div>
+                <div class="phero__round">
+                    <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=500&q=80"
+                        alt="Reception tables under warm string lights" width="500" height="500">
+                </div>
+                <div class="phero__chip"><svg class="icon">
+                        <use href="#i-star" />
+                    </svg><span><strong>Gold package</strong><small>Our most popular choice</small></span></div>
+            </div>
+        </section>
+
+        <!-- 2. Package cards -->
+        <section class="section" id="plans" aria-labelledby="plans-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">Choose Your Plan</span>
+                    <h2 class="title" id="plans-title">Three ways to <em>celebrate beautifully</em></h2>
+                    <p class="lead">Every package includes venue hire, tables, linen and a dedicated coordinator.</p>
+                </div>
+                <div class="grid grid--3">
+                    <article class="card pk" data-reveal style="--i:0">
+                        <div class="card__img"><img
+                                src="https://i.pinimg.com/1200x/35/b2/64/35b264eb220f02fb40976bd905adaee0.jpg"
+                                alt="Friends celebrating a birthday with confetti" width="800" height="533"
+                                loading="lazy"><span class="card__badge">Up to 100 guests</span></div>
+                        <div class="card__body">
+                            <h3>Silver</h3>
+                            <p class="pk__for">Intimate parties, engagements and private dinners.</p>
+                            <p class="plan__price">$2,500 <small>/ event</small></p>
+                            <ul class="ticks">
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>5-hour hall hire</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Standard menu</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Basic AV &amp; lighting</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Dedicated coordinator</li>
+                            </ul>
+                            <a class="btn btn--secondary pk__btn" href="login.html">Choose Silver</a>
+                        </div>
+                    </article>
+                    <article class="card pk pk--pop" data-reveal style="--i:1">
+                        <div class="card__img"><img
+                                src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=800&q=80"
+                                alt="Wedding ceremony space decorated with fresh florals" width="800" height="533"
+                                loading="lazy"><span class="card__badge">Up to 300 guests</span><span
+                                class="pk__tag">Popular</span></div>
+                        <div class="card__body">
+                            <h3>Gold</h3>
+                            <p class="pk__for">Weddings, receptions and milestone celebrations.</p>
+                            <p class="plan__price">$5,200 <small>/ event</small></p>
+                            <ul class="ticks">
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>7-hour hall hire</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Premium menu &amp; décor</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Bridal suite access</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Valet &amp; guest services</li>
+                            </ul>
+                            <a class="btn btn--primary pk__btn" href="login.html">Choose Gold</a>
+                        </div>
+                    </article>
+                    <article class="card pk" data-reveal style="--i:2">
+                        <div class="card__img"><img
+                                src="https://i.pinimg.com/1200x/15/82/d7/1582d73e54c573d5a768d7223b472d02.jpg"
+                                alt="Lavish gala table setting in a grand ballroom" width="800" height="533"
+                                loading="lazy"><span class="card__badge">Up to 800 guests</span></div>
+                        <div class="card__body">
+                            <h3>Platinum</h3>
+                            <p class="pk__for">Grand weddings, galas and corporate showpieces.</p>
+                            <p class="plan__price">$9,800 <small>/ event</small></p>
+                            <ul class="ticks">
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Full-day hall hire</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Signature menu &amp; bespoke décor</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>VIP lounge &amp; full AV</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Photography included</li>
+                            </ul>
+                            <a class="btn btn--secondary pk__btn" href="login.html">Choose Platinum</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Comparison table -->
+        <section class="section section--alt" id="compare" aria-labelledby="cmp-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">Compare</span>
+                    <h2 class="title" id="cmp-title">See what's in <em>every plan</em></h2>
+                    <p class="lead">A side-by-side look so you can choose with confidence.</p>
+                </div>
+                <div class="cmp" data-reveal tabindex="0" role="region" aria-label="Package comparison table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col"><span class="sr">Feature</span></th>
+                                <th scope="col">Silver<small>$2,500</small></th>
+                                <th scope="col" class="is-pop">Gold<small>$5,200 · Popular</small></th>
+                                <th scope="col">Platinum<small>$9,800</small></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Guest capacity</th>
+                                <td>Up to 100</td>
+                                <td class="is-pop">Up to 300</td>
+                                <td>Up to 800</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Hall hire</th>
+                                <td>5 hours</td>
+                                <td class="is-pop">7 hours</td>
+                                <td>Full day</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Dedicated coordinator</th>
+                                <td><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span class="sr">Included</span></span></td>
+                                <td class="is-pop"><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span class="sr">Included</span></span></td>
+                                <td><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span class="sr">Included</span></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Tables, chairs &amp; linen</th>
+                                <td><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span class="sr">Included</span></span></td>
+                                <td class="is-pop"><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span class="sr">Included</span></span></td>
+                                <td><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span class="sr">Included</span></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Menu</th>
+                                <td>Standard</td>
+                                <td class="is-pop">Premium</td>
+                                <td>Signature</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Décor</th>
+                                <td>Basic</td>
+                                <td class="is-pop">Premium</td>
+                                <td>Bespoke</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">AV &amp; lighting</th>
+                                <td>Basic</td>
+                                <td class="is-pop">Standard</td>
+                                <td>Full system</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Bridal suite</th>
+                                <td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td>
+                                <td class="is-pop"><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span class="sr">Included</span></span></td>
+                                <td><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span class="sr">Included</span></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Valet &amp; guest services</th>
+                                <td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td>
+                                <td class="is-pop"><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span class="sr">Included</span></span></td>
+                                <td><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span class="sr">Included</span></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">VIP lounge</th>
+                                <td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td>
+                                <td class="is-pop"><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td>
+                                <td><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span class="sr">Included</span></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Photography</th>
+                                <td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td>
+                                <td class="is-pop"><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td>
+                                <td><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span class="sr">Included</span></span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Included in every package -->
+        <section class="section" aria-labelledby="inc-title">
+            <div class="container">
+                <div class="split">
+                    <div class="pk-media" data-reveal>
+                        <div class="pk-media__frame">
+                            <img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1000&q=80"
+                                alt="Chef plating a gourmet dish for a banquet service" width="1000" height="1250"
+                                loading="lazy">
+                        </div>
+                        <span class="card__badge">Included in every plan</span>
+                        <div class="pk-media__note"><svg class="icon">
+                                <use href="#i-key" />
+                            </svg><span><strong>Free venue tour</strong><small>Visit before you decide</small></span>
+                        </div>
+                    </div>
+                    <div data-reveal style="--i:2">
+                        <span class="eyebrow">Always Included</span>
+                        <h2 class="title" id="inc-title">The essentials are <em>always covered</em></h2>
+                        <p class="lead">No matter which plan you choose, these come as standard so nothing important
+                            is ever left out.</p>
+                        <div class="inc-grid">
+                            <div class="inc"><svg class="icon">
+                                    <use href="#i-key" />
+                                </svg>
+                                <div>
+                                    <h3>Venue hire</h3>
+                                    <p>Your hall, reserved exclusively for you.</p>
+                                </div>
+                            </div>
+                            <div class="inc"><svg class="icon">
+                                    <use href="#i-star" />
+                                </svg>
+                                <div>
+                                    <h3>Tables &amp; linen</h3>
+                                    <p>Elegant seating and crisp table dressing.</p>
+                                </div>
+                            </div>
+                            <div class="inc"><svg class="icon">
+                                    <use href="#i-heart" />
+                                </svg>
+                                <div>
+                                    <h3>Dedicated coordinator</h3>
+                                    <p>One point of contact, start to finish.</p>
+                                </div>
+                            </div>
+                            <div class="inc"><svg class="icon">
+                                    <use href="#i-car" />
+                                </svg>
+                                <div>
+                                    <h3>Ample parking</h3>
+                                    <p>Easy arrival for every guest.</p>
+                                </div>
+                            </div>
+                            <div class="inc"><svg class="icon">
+                                    <use href="#i-zap" />
+                                </svg>
+                                <div>
+                                    <h3>AV &amp; lighting</h3>
+                                    <p>Sound and lighting suited to your plan.</p>
+                                </div>
+                            </div>
+                            <div class="inc"><svg class="icon">
+                                    <use href="#i-flower" />
+                                </svg>
+                                <div>
+                                    <h3>Welcome décor</h3>
+                                    <p>A tasteful entrance setup for guests.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Estimator -->
+        <section class="section section--alt" id="estimate" aria-labelledby="est-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">Estimate</span>
+                    <h2 class="title" id="est-title">Build your <em>own estimate</em></h2>
+                    <p class="lead">Choose a plan, set your guest count and add extras to see an indicative total.</p>
+                </div>
+                <div class="est" data-est data-reveal>
+                    <div class="est__form">
+                        <fieldset>
+                            <legend>1. Pick a package</legend>
+                            <div class="est__opts">
+                                <label class="opt"><input type="radio" name="pkg" value="2500" data-name="Silver" data-cap="100" checked><span>Silver <small>$2,500</small></span></label>
+                                <label class="opt"><input type="radio" name="pkg" value="5200" data-name="Gold" data-cap="300"><span>Gold <small>$5,200</small></span></label>
+                                <label class="opt"><input type="radio" name="pkg" value="9800" data-name="Platinum" data-cap="800"><span>Platinum <small>$9,800</small></span></label>
+                            </div>
+                        </fieldset>
+                        <fieldset>
+                            <legend>2. Guest count</legend>
+                            <div class="est__range">
+                                <input type="range" id="est-guests" min="20" max="800" step="10" value="80" aria-label="Number of guests">
+                                <output id="est-guests-out" for="est-guests">80 guests</output>
+                            </div>
+                            <p class="est__note" id="est-note" role="status"></p>
+                        </fieldset>
+                        <fieldset>
+                            <legend>3. Add-ons</legend>
+                            <div class="est__opts">
+                                <label class="opt opt--add"><input type="checkbox" name="addon" value="600" data-name="Live counters"><span>Live counters <small>+$600</small></span></label>
+                                <label class="opt opt--add"><input type="checkbox" name="addon" value="900" data-name="Décor &amp; florals"><span>Décor &amp; florals <small>+$900</small></span></label>
+                                <label class="opt opt--add"><input type="checkbox" name="addon" value="450" data-name="DJ &amp; sound"><span>DJ &amp; sound <small>+$450</small></span></label>
+                                <label class="opt opt--add"><input type="checkbox" name="addon" value="700" data-name="Photography"><span>Photography <small>+$700</small></span></label>
+                                <label class="opt opt--add"><input type="checkbox" name="addon" value="350" data-name="Valet &amp; guest services"><span>Valet <small>+$350</small></span></label>
+                            </div>
+                        </fieldset>
+                    </div>
+                    <aside class="est__sum" aria-label="Estimate summary">
+                        <h3>Your estimate</h3>
+                        <ul id="est-lines"></ul>
+                        <div class="est__total"><span>Estimated total</span><strong id="est-total">$0</strong></div>
+                        <a class="btn btn--primary" href="login.html">Request This Quote</a>
+                        <p class="est__fine">Indicative only. Your coordinator will confirm the final quote.</p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. FAQ -->
+        <section class="section" aria-labelledby="faq-title">
+            <div class="container">
+                <div class="faq-wrap">
+                    <div class="faq-side" data-reveal>
+                        <span class="eyebrow">FAQ</span>
+                        <h2 class="title" id="faq-title">Questions, <em>answered</em></h2>
+                        <p class="lead">Everything couples and planners ask us most about our packages.</p>
+                        <div class="faq-help"><span class="faq-help__icon"><svg class="icon">
+                                    <use href="#i-phone" />
+                                </svg></span><span><strong>Still unsure?</strong><a href="tel:+000000000000">+00 000 000 0000</a></span></div>
+                        <div class="faq__support">
+                            <h3>Plan with confidence</h3>
+                            <p>Compare the inclusions, then shape a plan around your event.</p>
+                            <ul>
+                                <li>Start with your guest count and date</li>
+                                <li>Choose a package and add any extra services</li>
+                                <li>Use the estimator for an indicative total</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="faq" data-reveal style="--i:1">
+                        <div class="faq__item is-open">
+                            <h3><button class="faq__q" id="faq-q1" aria-expanded="true" aria-controls="faq-a1">Can I upgrade my package later?<svg class="icon"><use href="#i-chev" /></svg></button></h3>
+                            <div class="faq__a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div><p>Yes. You can move to a higher plan at any time, subject to hall availability. Your coordinator will adjust the details and confirm the difference.</p></div></div>
+                        </div>
+                        <div class="faq__item">
+                            <h3><button class="faq__q" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">How early should I book my date?<svg class="icon"><use href="#i-chev" /></svg></button></h3>
+                            <div class="faq__a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div><p>Popular dates fill quickly, especially weekends in peak season. Check the live calendar from your dashboard and reserve as soon as you have a date in mind.</p></div></div>
+                        </div>
+                        <div class="faq__item">
+                            <h3><button class="faq__q" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">Can I customise the menu?<svg class="icon"><use href="#i-chev" /></svg></button></h3>
+                            <div class="faq__a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div><p>Absolutely. Our in-house chefs can tailor menus to dietary needs, cultural traditions and your favourite flavours, and live counters can be added to any plan.</p></div></div>
+                        </div>
+                        <div class="faq__item">
+                            <h3><button class="faq__q" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">Can I add services to any package?<svg class="icon"><use href="#i-chev" /></svg></button></h3>
+                            <div class="faq__a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div><p>Yes. Add-ons such as décor, DJ, photography and valet can be added to every plan. Use the estimator above to see an indicative total.</p></div></div>
+                        </div>
+                        <div class="faq__item">
+                            <h3><button class="faq__q" id="faq-q5" aria-expanded="false" aria-controls="faq-a5">How do payments work?<svg class="icon"><use href="#i-chev" /></svg></button></h3>
+                            <div class="faq__a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div><p>Pay securely online and follow every payment from your client dashboard. Your coordinator will confirm the schedule when you book.</p></div></div>
+                        </div>
+                        <div class="faq__item">
+                            <h3><button class="faq__q" id="faq-q6" aria-expanded="false" aria-controls="faq-a6">Can I visit the venue first?<svg class="icon"><use href="#i-chev" /></svg></button></h3>
+                            <div class="faq__a" id="faq-a6" role="region" aria-labelledby="faq-q6"><div><p>Of course. We offer a free venue tour so you can see the halls, meet the team and picture your day before you decide.</p></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CTA (package planning steps) -->
+        <section class="section section--alt" aria-labelledby="pc-title">
+            <div class="container">
+                <div class="pcta" data-reveal>
+                    <div class="pcta__copy">
+                        <span class="eyebrow">Your celebration, your way</span>
+                        <h2 class="title" id="pc-title">Build a package that <em>feels like you</em></h2>
+                        <p class="lead">Choose a plan, add the details that matter and get a quick estimate for your event.</p>
+                    </div>
+                    <ol class="pcta__steps">
+                        <li><span class="pcta__step-no">01</span><span><strong>Choose your plan</strong><small>Silver, Gold or Platinum</small></span></li>
+                        <li><span class="pcta__step-no">02</span><span><strong>Make it yours</strong><small>Add the extras you want</small></span></li>
+                        <li><span class="pcta__step-no">03</span><span><strong>See your estimate</strong><small>Adjust it as you go</small></span></li>
+                    </ol>
+                    <div class="btn-row btn-row--center pcta__actions">
+                        <a class="btn btn--primary" href="#plans">Compare Packages</a>
+                        <a class="btn btn--secondary" href="#estimate">Build My Estimate</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (same as home) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div><a class="logo" href="index.html"><img class="logo__img" src="logo.png" alt="" width="400" height="324"><span class="logo__copy"><span>Aurelia <em>Banquets</em></span><small>Weddings · Events · Celebrations</small></span></a>
+                    <p>Elegant spaces, thoughtful details, and warm hospitality for the celebrations you will remember forever.</p>
+                    <div class="social"><a href="#" aria-label="Facebook"><svg class="icon">
+                                <use href="#i-fb" />
+                            </svg></a><a href="#" aria-label="Instagram"><svg class="icon">
+                                <use href="#i-ig" />
+                            </svg></a><a href="#" aria-label="YouTube"><svg class="icon">
+                                <use href="#i-yt" />
+                            </svg></a><a href="#" aria-label="X"><svg class="icon">
+                                <use href="#i-tw" />
+                            </svg></a></div>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="halls.html">Halls</a></li>
+                        <li><a href="service.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Our Halls</h3>
+                    <ul>
+                        <li><a href="halls.html">The Pearl Room</a></li>
+                        <li><a href="halls.html">The Garnet Hall</a></li>
+                        <li><a href="halls.html">The Aurelia Grand</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Get In Touch</h3>
+                    <ul>
+                        <li class="footer__contact"><span class="footer__contact-icon"><svg class="icon"><use href="#i-pin" /></svg></span><span>12 Grand Avenue,<br>Your City</span></li>
+                        <li class="footer__contact"><span class="footer__contact-icon"><svg class="icon"><use href="#i-phone" /></svg></span><a href="tel:+000000000000">+00 000 000 0000</a></li>
+                        <li class="footer__contact"><span class="footer__contact-icon"><svg class="icon"><use href="#i-mail" /></svg></span><a href="mailto:hello@aurelia-banquets.example">hello@aurelia-banquets.example</a></li>
+                        <li class="footer__hours">Open daily · 9am–9pm</li>
+                    </ul>
+                </div>
+                <div class="footer__invite">
+                    <h3>Start Planning</h3>
+                    <p>Make room for the moments that matter. Our events team is ready to help bring your celebration to life.</p>
+                    <a class="btn btn--primary" href="login.html">Plan Your Event <svg class="icon"><use href="#i-arrow" /></svg></a>
+                </div>
+            </div>
+            <div class="footer__bar"><span>© 2026 Aurelia Banquets. All rights reserved.</span>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms</a></li>
+                </ul>
+                <a class="footer__top" href="#top" aria-label="Back to top"><svg class="icon"><use href="#i-up" /></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+    <script src="packages.js"></script>
+</body>
+
+</html>

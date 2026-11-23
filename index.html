@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Aurelia Banquets | Weddings, Receptions & Corporate Events Venue</title>
+    <meta name="description"
+        content="Aurelia Banquets: a grand party hall and banquet venue for weddings, receptions, birthdays and corporate events. Check availability and book your date.">
+    <link rel="canonical" href="https://www.example.com/">
+    <meta property="og:title" content="Aurelia Banquets">
+    <meta property="og:description" content="A grand venue for unforgettable celebrations.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1200">
+    <meta name="twitter:card" content="summary_large_image">
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"EventVenue","name":"Aurelia Banquets","address":"12 Grand Avenue, Your City","telephone":"+00 000 000 0000","maximumAttendeeCapacity":1200}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Icon sprite -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="i-logo" viewBox="0 0 24 24">
+                <path d="M3 18h18M5 18V9l3.5 3L12 5l3.5 7L19 9v9" />
+            </symbol>
+            <symbol id="i-moon" viewBox="0 0 24 24">
+                <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+            </symbol>
+            <symbol id="i-rtl" viewBox="0 0 24 24">
+                <path d="M4 7h15m-4-4 4 4-4 4M20 17H5m4-4-4 4 4 4" />
+            </symbol>
+            <symbol id="i-menu" viewBox="0 0 24 24">
+                <path d="M4 6h16M4 12h16M4 18h16" />
+            </symbol>
+            <symbol id="i-x" viewBox="0 0 24 24">
+                <path d="M6 6l12 12M18 6L6 18" />
+            </symbol>
+            <symbol id="i-chev" viewBox="0 0 24 24">
+                <path d="m6 9 6 6 6-6" />
+            </symbol>
+            <symbol id="i-arrow" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+            </symbol>
+            <symbol id="i-left" viewBox="0 0 24 24">
+                <path d="m15 6-6 6 6 6" />
+            </symbol>
+            <symbol id="i-right" viewBox="0 0 24 24">
+                <path d="m9 6 6 6-6 6" />
+            </symbol>
+            <symbol id="i-check" viewBox="0 0 24 24">
+                <path d="m5 12 5 5 9-10" />
+            </symbol>
+            <symbol id="i-star" viewBox="0 0 24 24">
+                <path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" />
+            </symbol>
+            <symbol id="i-car" viewBox="0 0 24 24">
+                <path d="M5 16v-5l2-5h10l2 5v5M3 16h18M7.5 13h.01M16.5 13h.01" />
+            </symbol>
+            <symbol id="i-food" viewBox="0 0 24 24">
+                <path d="M6 3v8M10 3v8M6 7h4M8 11v10M17 3c-2 2-2 6 0 8v10" />
+            </symbol>
+            <symbol id="i-heart" viewBox="0 0 24 24">
+                <path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z" />
+            </symbol>
+            <symbol id="i-zap" viewBox="0 0 24 24">
+                <path d="M13 2 4 14h7l-1 8 9-12h-7z" />
+            </symbol>
+            <symbol id="i-flower" viewBox="0 0 24 24">
+                <path d="M12 22v-9M12 13a4 4 0 0 1-4-6 4 4 0 0 1 8 0 4 4 0 0 1-4 6z" />
+            </symbol>
+            <symbol id="i-music" viewBox="0 0 24 24">
+                <path d="M9 18V5l12-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM21 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
+            </symbol>
+            <symbol id="i-camera" viewBox="0 0 24 24">
+                <path d="M4 8h3l2-3h6l2 3h3v11H4zM12 17a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z" />
+            </symbol>
+            <symbol id="i-key" viewBox="0 0 24 24">
+                <path d="M15 9a4 4 0 1 0-3.5 4L11 15H9v2H7v2H4v-3l7.5-7.5M16 7h.01" />
+            </symbol>
+            <symbol id="i-fb" viewBox="0 0 24 24">
+                <path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z" />
+            </symbol>
+            <symbol id="i-ig" viewBox="0 0 24 24">
+                <rect x="4" y="4" width="16" height="16" rx="5" />
+                <circle cx="12" cy="12" r="3.5" />
+                <path d="M17 7h.01" />
+            </symbol>
+            <symbol id="i-yt" viewBox="0 0 24 24">
+                <rect x="3" y="6" width="18" height="12" rx="4" />
+                <path d="m10 9 5 3-5 3z" />
+            </symbol>
+            <symbol id="i-tw" viewBox="0 0 24 24">
+                <path d="M4 4l16 16M20 4 4 20" />
+            </symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z" />
+                <circle cx="12" cy="10" r="2.5" />
+            </symbol>
+            <symbol id="i-phone" viewBox="0 0 24 24">
+                <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.8 2.1z" />
+            </symbol>
+            <symbol id="i-mail" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+            </symbol>
+            <symbol id="i-up" viewBox="0 0 24 24">
+                <path d="M12 19V5m-7 7 7-7 7 7" />
+            </symbol>
+        </defs>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header -->
+    <header class="header" id="top">
+        <div class="container header__inner">
+            <a class="logo" href="index.html" aria-label="Aurelia Banquets home"><img class="logo__img" src="logo.png" alt="" width="400" height="324"><span class="logo__copy"><span>Aurelia <em>Banquets</em></span><small>Weddings · Events · Celebrations</small></span></a>
+            <nav class="nav" aria-label="Main">
+                <div class="dropdown">
+                    <button class="nav__link nav__link--current" aria-expanded="false" aria-haspopup="true">Home <svg class="icon">
+                            <use href="#i-chev" />
+                        </svg></button>
+                    <div class="dropdown__menu">
+                        <a class="dropdown__item" href="index.html" aria-current="page">Home 1 – Classic</a>
+                        <a class="dropdown__item" href="home-2.html">Home 2 – Premium</a>
+                    </div>
+                </div>
+                <a class="nav__link" href="about.html">About</a>
+                <a class="nav__link" href="halls.html">Halls</a>
+                <a class="nav__link" href="packages.html">Packages</a>
+                <a class="nav__link" href="service.html">Services</a>
+                <a class="nav__link" href="gallery.html">Gallery</a>
+                <a class="nav__link" href="contact.html">Contact</a>
+                <a class="nav__link" href="dashboard.html">Dashboard</a>
+            </nav>
+            <div class="header__tools">
+                <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode"><svg class="icon">
+                        <use href="#i-moon" />
+                    </svg></button>
+                <button class="icon-btn" data-rtl-toggle aria-label="Toggle right-to-left layout"><svg class="icon">
+                        <use href="#i-rtl" />
+                    </svg></button>
+                <a class="btn btn--primary header__cta" href="login.html">Login</a>
+                <button class="icon-btn burger" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="mobile-menu"><svg class="icon icon--open">
+                        <use href="#i-menu" />
+                    </svg><svg class="icon icon--close">
+                        <use href="#i-x" />
+                    </svg></button>
+            </div>
+        </div>
+        <nav class="mobile" id="mobile-menu" aria-label="Mobile">
+            <button class="mobile__acc" aria-expanded="false">Home <svg class="icon">
+                    <use href="#i-chev" />
+                </svg></button>
+            <div class="mobile__sub"><a href="index.html" aria-current="page">Home 1 – Classic</a><a
+                    href="home-2.html">Home 2 – Premium</a></div>
+            <a href="about.html">About</a><a href="halls.html">Halls</a><a href="packages.html">Packages</a><a
+                href="service.html">Services</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a
+                href="dashboard.html">Dashboard</a>
+            <a class="btn btn--primary" href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- 1. Hero -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__bg"><img
+                    src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1920&q=80"
+                    alt="Grand banquet hall with chandeliers and elegantly set round tables" width="1920" height="1080">
+            </div>
+            <div class="container">
+                <div class="hero__content">
+                    <span class="eyebrow" style="--i:0">Weddings · Receptions · Galas</span>
+                    <h1 class="title" id="hero-title" style="--i:1">Where every celebration becomes
+                        <em>unforgettable</em></h1>
+                    <p class="lead" style="--i:2">A grand, light-filled venue with in-house catering and a dedicated
+                        events team, from intimate parties to 1,200-guest galas.</p>
+                    <div class="btn-row" style="--i:3"><a class="btn btn--primary" href="dashboard.html">Check
+                            Availability</a><a class="btn btn--secondary" href="halls.html">Explore Halls</a></div>
+                    <ul class="hero__trust" style="--i:4">
+                        <li><svg class="icon">
+                                <use href="#i-check" />
+                            </svg>1,200+ events hosted</li>
+                        <li><svg class="icon">
+                                <use href="#i-check" />
+                            </svg>In-house catering</li>
+                        <li><svg class="icon">
+                                <use href="#i-check" />
+                            </svg>Free venue tour</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Welcome -->
+        <section class="section" id="about-us" aria-labelledby="welcome-title">
+            <div class="container">
+                <div class="split">
+                    <div data-reveal>
+                        <span class="eyebrow">About</span>
+                        <h2 class="title" id="welcome-title">A venue designed for <em>moments that matter</em></h2>
+                        <p class="lead">Soaring ceilings, crystal chandeliers and flexible layouts, backed by a team
+                            that handles every detail from first tour to last dance.</p>
+                        <ul class="highlights">
+                            <li class="hl"><svg class="icon">
+                                    <use href="#i-car" />
+                                </svg>Ample parking</li>
+                            <li class="hl"><svg class="icon">
+                                    <use href="#i-food" />
+                                </svg>In-house catering</li>
+                            <li class="hl"><svg class="icon">
+                                    <use href="#i-heart" />
+                                </svg>Bridal suite</li>
+                            <li class="hl"><svg class="icon">
+                                    <use href="#i-zap" />
+                                </svg>AV & lighting</li>
+                        </ul>
+                    </div>
+                    <img class="media" data-reveal style="--i:2"
+                        src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1000&q=80"
+                        alt="Wedding reception tables decorated with flowers and candles" width="1000" height="750"
+                        loading="lazy">
+                </div>
+                <div class="counters" data-reveal>
+                    <div class="counter"><strong data-count="15">0</strong><span>Years of service</span></div>
+                    <div class="counter"><strong data-count="1200" data-suffix="+">0</strong><span>Events hosted</span>
+                    </div>
+                    <div class="counter"><strong data-count="3">0</strong><span>Grand halls</span></div>
+                    <div class="counter"><strong data-count="1200">0</strong><span>Max capacity</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Halls -->
+        <section class="section section--alt" aria-labelledby="halls-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">Our Halls</span>
+                    <h2 class="title" id="halls-title">Find the hall that <em>fits your guest list</em></h2>
+                    <p class="lead">From intimate gatherings to grand galas, three spaces, one standard of excellence.
+                    </p>
+                </div>
+                <div class="grid grid--3">
+                    <article class="card" data-reveal style="--i:0">
+                        <div class="card__img"><img
+                                src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80"
+                                alt="Small elegant hall with round tables set for a private dinner" width="800"
+                                height="533" loading="lazy"><span class="card__badge">Up to 150 guests</span></div>
+                        <div class="card__body">
+                            <h3>The Pearl Room</h3>
+                            <p>Warm and intimate, ideal for birthdays and private dinners.</p>
+                            <ul class="ticks">
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Private bar</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Flexible seating</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Garden access</li>
+                            </ul><a class="card__link" href="halls.html">View Hall <svg class="icon">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                    <article class="card" data-reveal style="--i:1">
+                        <div class="card__img"><img
+                                src="https://i.pinimg.com/1200x/2b/40/b7/2b40b73c12ba4c84a06fe2be97fe39c4.jpg"
+                                alt="Mid-sized banquet hall with stage and warm lighting" width="800" height="533"
+                                loading="lazy"><span class="card__badge">150–400 guests</span></div>
+                        <div class="card__body">
+                            <h3>The Garnet Hall</h3>
+                            <p>A versatile hall with a stage, perfect for receptions and corporate dinners.</p>
+                            <ul class="ticks">
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Stage & dance floor</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>LED lighting</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Bridal suite</li>
+                            </ul><a class="card__link" href="halls.html">View Hall <svg class="icon">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                    <article class="card" data-reveal style="--i:2">
+                        <div class="card__img"><img
+                                src="https://i.pinimg.com/1200x/08/52/93/085293e3c0b6eeee4513e5e05248be81.jpg"
+                                alt="Grand ballroom decorated for a large wedding celebration" width="800" height="533"
+                                loading="lazy"><span class="card__badge">400–1,200 guests</span></div>
+                        <div class="card__body">
+                            <h3>The Aurelia Grand</h3>
+                            <p>Our flagship ballroom for the largest weddings and galas.</p>
+                            <ul class="ticks">
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Crystal chandeliers</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Full AV system</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>VIP lounge</li>
+                            </ul><a class="card__link" href="halls.html">View Hall <svg class="icon">
+                                    <use href="#i-arrow" />
+                                </svg></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Steps -->
+        <section class="section" aria-labelledby="steps-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">How It Works</span>
+                    <h2 class="title" id="steps-title">Book in <em>4 easy steps</em></h2>
+                    <p class="lead">Plan everything online and track it all from your client dashboard.</p>
+                </div>
+                <ol class="steps">
+                    <li class="step" data-reveal style="--i:0"><span class="step__num">1</span>
+                        <h3>Check availability</h3>
+                        <p>Browse the live calendar for your hall.</p>
+                    </li>
+                    <li class="step" data-reveal style="--i:1"><span class="step__num">2</span>
+                        <h3>Choose your date</h3>
+                        <p>Pick a slot and reserve it instantly.</p>
+                    </li>
+                    <li class="step" data-reveal style="--i:2"><span class="step__num">3</span>
+                        <h3>Select add-ons</h3>
+                        <p>Add catering, décor, DJ and more.</p>
+                    </li>
+                    <li class="step" data-reveal style="--i:3"><span class="step__num">4</span>
+                        <h3>Pay & track</h3>
+                        <p>Pay securely and follow every payment.</p>
+                    </li>
+                </ol>
+                <p class="legend" aria-label="Calendar legend"><span><i class="dot dot--ok"></i>Available</span><span><i
+                            class="dot dot--bad"></i>Booked</span><span><i class="dot dot--warn"></i>Pending</span></p>
+            </div>
+        </section>
+
+        <!-- 5. Packages -->
+        <section class="section section--alt" aria-labelledby="pk-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">Packages</span>
+                    <h2 class="title" id="pk-title">Simple plans, <em>generous value</em></h2>
+                    <p class="lead">Every package includes venue hire, tables, linen and a dedicated coordinator.</p>
+                </div>
+                <div class="grid grid--3">
+                    <article class="card plan" data-reveal style="--i:0">
+                        <h3>Silver</h3>
+                        <p class="plan__price">$2,500 <small>/ event</small></p>
+                        <ul class="ticks">
+                            <li><svg class="icon">
+                                    <use href="#i-check" />
+                                </svg>Up to 100 guests</li>
+                            <li><svg class="icon">
+                                    <use href="#i-check" />
+                                </svg>5-hour hall hire</li>
+                            <li><svg class="icon">
+                                    <use href="#i-check" />
+                                </svg>Standard menu</li>
+                        </ul><a class="btn btn--secondary" href="packages.html">Choose Silver</a>
+                    </article>
+                    <article class="card plan plan--pop" data-reveal style="--i:1"><span
+                            class="plan__tag">Popular</span>
+                        <h3>Gold</h3>
+                        <p class="plan__price">$5,200 <small>/ event</small></p>
+                        <ul class="ticks">
+                            <li><svg class="icon">
+                                    <use href="#i-check" />
+                                </svg>Up to 300 guests</li>
+                            <li><svg class="icon">
+                                    <use href="#i-check" />
+                                </svg>7-hour hall hire</li>
+                            <li><svg class="icon">
+                                    <use href="#i-check" />
+                                </svg>Premium menu & décor</li>
+                        </ul><a class="btn btn--primary" href="packages.html">Choose Gold</a>
+                    </article>
+                    <article class="card plan" data-reveal style="--i:2">
+                        <h3>Platinum</h3>
+                        <p class="plan__price">$9,800 <small>/ event</small></p>
+                        <ul class="ticks">
+                            <li><svg class="icon">
+                                    <use href="#i-check" />
+                                </svg>Up to 800 guests</li>
+                            <li><svg class="icon">
+                                    <use href="#i-check" />
+                                </svg>Full-day hire</li>
+                            <li><svg class="icon">
+                                    <use href="#i-check" />
+                                </svg>All-inclusive services</li>
+                        </ul><a class="btn btn--secondary" href="packages.html">Choose Platinum</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Add-ons -->
+        <section class="section" id="services" aria-labelledby="ad-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">Our Services</span>
+                    <h2 class="title" id="ad-title">Everything for a <em>flawless event</em></h2>
+                    <p class="lead">Mix and match services to build your perfect day.</p>
+                </div>
+                <div class="grid grid--3">
+                    <article class="card addon" data-reveal style="--i:0"><svg class="icon">
+                            <use href="#i-food" />
+                        </svg>
+                        <h3>Curated menus</h3>
+                        <p>Multi-cuisine buffets and plated dinners.</p>
+                    </article>
+                    <article class="card addon" data-reveal style="--i:1"><svg class="icon">
+                            <use href="#i-zap" />
+                        </svg>
+                        <h3>Live counters</h3>
+                        <p>Chef-run stations for a lively dining experience.</p>
+                    </article>
+                    <article class="card addon" data-reveal style="--i:2"><svg class="icon">
+                            <use href="#i-flower" />
+                        </svg>
+                        <h3>Décor & florals</h3>
+                        <p>Stage design, centrepieces and fresh flowers.</p>
+                    </article>
+                    <article class="card addon" data-reveal style="--i:3"><svg class="icon">
+                            <use href="#i-music" />
+                        </svg>
+                        <h3>DJ & sound</h3>
+                        <p>Professional DJs, live bands and sound systems.</p>
+                    </article>
+                    <article class="card addon" data-reveal style="--i:4"><svg class="icon">
+                            <use href="#i-camera" />
+                        </svg>
+                        <h3>Photography</h3>
+                        <p>Photo and film teams to capture every moment.</p>
+                    </article>
+                    <article class="card addon" data-reveal style="--i:5"><svg class="icon">
+                            <use href="#i-key" />
+                        </svg>
+                        <h3>Valet & guest services</h3>
+                        <p>Valet parking, ushers and guest assistance.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Gallery -->
+        <section class="section section--alt" aria-labelledby="gal-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">Gallery</span>
+                    <h2 class="title" id="gal-title">Moments we've <em>had the joy to host</em></h2>
+                </div>
+                <div class="gal" data-reveal>
+                    <button class="gal__btn"
+                        data-full="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1600&q=80"><img
+                            src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=500&q=70"
+                            alt="Grand ballroom set for a wedding" width="500" height="500" loading="lazy"></button>
+                    <button class="gal__btn"
+                        data-full="https://i.pinimg.com/736x/d6/37/25/d63725ebb885ba58141e09efb409f099.jpg"><img
+                            src="https://i.pinimg.com/736x/d6/37/25/d63725ebb885ba58141e09efb409f099.jpg"
+                            alt="Floral table centrepieces at a reception" width="500" height="500"
+                            loading="lazy"></button>
+                    <button class="gal__btn"
+                        data-full="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=80"><img
+                            src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=500&q=70"
+                            alt="Banquet tables laid for dinner" width="500" height="500" loading="lazy"></button>
+                    <button class="gal__btn"
+                        data-full="https://i.pinimg.com/1200x/d2/5b/e6/d25be66cbf65d20212c16df5349b12ed.jpg"><img
+                            src="https://i.pinimg.com/1200x/d2/5b/e6/d25be66cbf65d20212c16df5349b12ed.jpg"
+                            alt="Event hall with stage lighting" width="500" height="500" loading="lazy"></button>
+                    <button class="gal__btn"
+                        data-full="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1600&q=80"><img
+                            src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=500&q=70"
+                            alt="Wedding aisle decorated with flowers" width="500" height="500" loading="lazy"></button>
+                    <button class="gal__btn"
+                        data-full="https://i.pinimg.com/1200x/d8/c6/ef/d8c6eff25b8bf6b6a05e0cc12b6e665d.jpg"><img
+                            src="https://i.pinimg.com/1200x/d8/c6/ef/d8c6eff25b8bf6b6a05e0cc12b6e665d.jpg"
+                            alt="Birthday party setup with balloons" width="500" height="500" loading="lazy"></button>
+                </div>
+                <div class="btn-row btn-row--center" style="margin-block-start:2rem"><a class="btn btn--secondary"
+                        href="gallery.html">View Full Gallery</a></div>
+            </div>
+        </section>
+
+        <!-- 8. Testimonials + CTA -->
+        <section class="section" aria-labelledby="t-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">Testimonials</span>
+                    <h2 class="title" id="t-title">Loved by <em>hundreds of couples</em></h2>
+                </div>
+                <div class="slider" data-reveal role="region" aria-roledescription="carousel"
+                    aria-label="Client reviews">
+                    <div class="slider__viewport">
+                        <div class="slider__track">
+                            <figure class="slide">
+                                <div class="stars"><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg></div>
+                                <blockquote>Our wedding was magical. The team thought of everything and our guests are
+                                    still talking about it.</blockquote><cite>Priya & Arjun<small>Wedding, 320
+                                        guests</small></cite>
+                            </figure>
+                            <figure class="slide">
+                                <div class="stars"><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg></div>
+                                <blockquote>Flawless corporate gala. The AV, catering and service were truly world
+                                    class.</blockquote><cite>Rahul Mehta<small>Annual Gala, 600 guests</small></cite>
+                            </figure>
+                            <figure class="slide">
+                                <div class="stars"><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg><svg class="icon">
+                                        <use href="#i-star" />
+                                    </svg></div>
+                                <blockquote>The online booking made planning effortless, and the décor exceeded every
+                                    expectation.</blockquote><cite>Sara Khan<small>50th Birthday, 120
+                                        guests</small></cite>
+                            </figure>
+                        </div>
+                    </div>
+                    <button class="icon-btn slider__btn slider__btn--prev" aria-label="Previous review"><svg
+                            class="icon icon--flip">
+                            <use href="#i-left" />
+                        </svg></button>
+                    <button class="icon-btn slider__btn slider__btn--next" aria-label="Next review"><svg
+                            class="icon icon--flip">
+                            <use href="#i-right" />
+                        </svg></button>
+                    <div class="dots" role="group" aria-label="Choose review"></div>
+                </div>
+                <div class="cta" data-reveal>
+                    <span class="eyebrow">Ready when you are</span>
+                    <h2 class="title">Let's plan your <em>perfect day</em></h2>
+                    <p class="lead">Dates fill quickly. Reserve yours today.</p>
+                    <div class="btn-row btn-row--center"><a class="btn btn--primary" href="contact.html">Contact Us</a>
+                        <a class="btn btn--secondary" href="packages.html">View Packages</a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div><a class="logo" href="index.html"><img class="logo__img" src="logo.png" alt="" width="400" height="324"><span class="logo__copy"><span>Aurelia <em>Banquets</em></span><small>Weddings · Events · Celebrations</small></span></a>
+                    <p>Elegant spaces, thoughtful details, and warm hospitality for the celebrations you will remember forever.</p>
+                    <div class="social"><a href="#" aria-label="Facebook"><svg class="icon">
+                                <use href="#i-fb" />
+                            </svg></a><a href="#" aria-label="Instagram"><svg class="icon">
+                                <use href="#i-ig" />
+                            </svg></a><a href="#" aria-label="YouTube"><svg class="icon">
+                                <use href="#i-yt" />
+                            </svg></a><a href="#" aria-label="X"><svg class="icon">
+                                <use href="#i-tw" />
+                            </svg></a></div>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="halls.html">Halls</a></li>
+                        <li><a href="service.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Our Halls</h3>
+                    <ul>
+                        <li><a href="halls.html">The Pearl Room</a></li>
+                        <li><a href="halls.html">The Garnet Hall</a></li>
+                        <li><a href="halls.html">The Aurelia Grand</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Get In Touch</h3>
+                    <ul>
+                        <li class="footer__contact"><span class="footer__contact-icon"><svg class="icon"><use href="#i-pin" /></svg></span><span>12 Grand Avenue,<br>Your City</span></li>
+                        <li class="footer__contact"><span class="footer__contact-icon"><svg class="icon"><use href="#i-phone" /></svg></span><a href="tel:+000000000000">+00 000 000 0000</a></li>
+                        <li class="footer__contact"><span class="footer__contact-icon"><svg class="icon"><use href="#i-mail" /></svg></span><a href="mailto:hello@aurelia-banquets.example">hello@aurelia-banquets.example</a></li>
+                        <li class="footer__hours">Open daily · 9am–9pm</li>
+                    </ul>
+                </div>
+                <div class="footer__invite">
+                    <h3>Start Planning</h3>
+                    <p>Make room for the moments that matter. Our events team is ready to help bring your celebration to life.</p>
+                    <a class="btn btn--primary" href="login.html">Plan Your Event <svg class="icon"><use href="#i-arrow" /></svg></a>
+                </div>
+            </div>
+            <div class="footer__bar"><span>© 2026 Aurelia Banquets. All rights reserved.</span>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms</a></li>
+                </ul>
+                <a class="footer__top" href="#top" aria-label="Back to top"><svg class="icon"><use href="#i-up" /></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <button class="icon-btn lightbox__close" aria-label="Close"><svg class="icon">
+                <use href="#i-x" />
+            </svg></button>
+        <button class="icon-btn lightbox__prev" aria-label="Previous image"><svg class="icon icon--flip">
+                <use href="#i-left" />
+            </svg></button>
+        <figure><img src="" alt="" width="1600" height="1067">
+            <figcaption></figcaption>
+        </figure>
+        <button class="icon-btn lightbox__next" aria-label="Next image"><svg class="icon icon--flip">
+                <use href="#i-right" />
+            </svg></button>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>

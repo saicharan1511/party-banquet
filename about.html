@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>About Us | Aurelia Banquets</title>
+    <meta name="description"
+        content="Meet Aurelia Banquets: our story, values, journey and the team behind 1,200+ weddings, receptions and corporate events.">
+    <link rel="canonical" href="https://www.example.com/about.html">
+    <meta property="og:title" content="About Aurelia Banquets">
+    <meta property="og:description" content="Our story, our values and the team behind every celebration.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1200">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="about.css">
+</head>
+
+<body>
+    <!-- Icon sprite -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="i-logo" viewBox="0 0 24 24">
+                <path d="M3 18h18M5 18V9l3.5 3L12 5l3.5 7L19 9v9" />
+            </symbol>
+            <symbol id="i-moon" viewBox="0 0 24 24">
+                <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+            </symbol>
+            <symbol id="i-rtl" viewBox="0 0 24 24">
+                <path d="M4 7h15m-4-4 4 4-4 4M20 17H5m4-4-4 4 4 4" />
+            </symbol>
+            <symbol id="i-menu" viewBox="0 0 24 24">
+                <path d="M4 6h16M4 12h16M4 18h16" />
+            </symbol>
+            <symbol id="i-x" viewBox="0 0 24 24">
+                <path d="M6 6l12 12M18 6L6 18" />
+            </symbol>
+            <symbol id="i-chev" viewBox="0 0 24 24">
+                <path d="m6 9 6 6 6-6" />
+            </symbol>
+            <symbol id="i-arrow" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+            </symbol>
+            <symbol id="i-check" viewBox="0 0 24 24">
+                <path d="m5 12 5 5 9-10" />
+            </symbol>
+            <symbol id="i-star" viewBox="0 0 24 24">
+                <path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" />
+            </symbol>
+            <symbol id="i-heart" viewBox="0 0 24 24">
+                <path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z" />
+            </symbol>
+            <symbol id="i-clock" viewBox="0 0 24 24">
+                <path d="M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" />
+            </symbol>
+            <symbol id="i-fb" viewBox="0 0 24 24">
+                <path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z" />
+            </symbol>
+            <symbol id="i-ig" viewBox="0 0 24 24">
+                <rect x="4" y="4" width="16" height="16" rx="5" />
+                <circle cx="12" cy="12" r="3.5" />
+                <path d="M17 7h.01" />
+            </symbol>
+            <symbol id="i-yt" viewBox="0 0 24 24">
+                <rect x="3" y="6" width="18" height="12" rx="4" />
+                <path d="m10 9 5 3-5 3z" />
+            </symbol>
+            <symbol id="i-tw" viewBox="0 0 24 24">
+                <path d="M4 4l16 16M20 4 4 20" />
+            </symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z" />
+                <circle cx="12" cy="10" r="2.5" />
+            </symbol>
+            <symbol id="i-phone" viewBox="0 0 24 24">
+                <path
+                    d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.8 2.1z" />
+            </symbol>
+            <symbol id="i-mail" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+            </symbol>
+            <symbol id="i-up" viewBox="0 0 24 24">
+                <path d="M12 19V5m-7 7 7-7 7 7" />
+            </symbol>
+        </defs>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header -->
+    <header class="header" id="top">
+        <div class="container header__inner">
+            <a class="logo" href="index.html" aria-label="Aurelia Banquets home"><img class="logo__img" src="logo.png" alt="" width="400" height="324"><span class="logo__copy"><span>Aurelia <em>Banquets</em></span><small>Weddings · Events · Celebrations</small></span></a>
+            <nav class="nav" aria-label="Main">
+                <div class="dropdown">
+                    <button class="nav__link" aria-expanded="false" aria-haspopup="true">Home <svg class="icon">
+                            <use href="#i-chev" />
+                        </svg></button>
+                    <div class="dropdown__menu">
+                        <a class="dropdown__item" href="index.html">Home 1 – Classic</a>
+                        <a class="dropdown__item" href="home-2.html">Home 2 – Premium</a>
+                    </div>
+                </div>
+                <a class="nav__link nav__link--current" href="about.html" aria-current="page">About</a>
+                <a class="nav__link" href="halls.html">Halls</a>
+                <a class="nav__link" href="packages.html">Packages</a>
+                <a class="nav__link" href="service.html">Services</a>
+                <a class="nav__link" href="gallery.html">Gallery</a>
+                <a class="nav__link" href="contact.html">Contact</a>
+                <a class="nav__link" href="dashboard.html">Dashboard</a>
+            </nav>
+            <div class="header__tools">
+                <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode"><svg class="icon">
+                        <use href="#i-moon" />
+                    </svg></button>
+                <button class="icon-btn" data-rtl-toggle aria-label="Toggle right-to-left layout"><svg class="icon">
+                        <use href="#i-rtl" />
+                    </svg></button>
+                <a class="btn btn--primary header__cta" href="login.html">Login</a>
+                <button class="icon-btn burger" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="mobile-menu"><svg class="icon icon--open">
+                        <use href="#i-menu" />
+                    </svg><svg class="icon icon--close">
+                        <use href="#i-x" />
+                    </svg></button>
+            </div>
+        </div>
+        <nav class="mobile" id="mobile-menu" aria-label="Mobile">
+            <button class="mobile__acc" aria-expanded="false">Home <svg class="icon">
+                    <use href="#i-chev" />
+                </svg></button>
+            <div class="mobile__sub"><a href="index.html">Home 1 – Classic</a><a
+                    href="home-2.html">Home 2 – Premium</a></div>
+            <a href="about.html" aria-current="page">About</a><a href="halls.html">Halls</a><a href="packages.html">Packages</a><a
+                href="service.html">Services</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a
+                href="dashboard.html">Dashboard</a>
+            <a class="btn btn--primary" href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- 1. Hero (split layout, full screen) -->
+        <section class="ab-hero" aria-labelledby="ab-hero-title">
+            <div class="container ab-hero__grid">
+                <div class="ab-hero__copy">
+                    <span class="eyebrow" style="--i:0">About Aurelia Banquets</span>
+                    <h1 class="title" id="ab-hero-title" style="--i:1">Fifteen years of making <em>every moment</em>
+                        feel like home</h1>
+                    <p class="lead" style="--i:2">We are a family-run venue with a simple belief: a celebration is only
+                        as good as the care behind it. Meet the people, the spaces and the story.</p>
+                    <div class="btn-row" style="--i:3"><a class="btn btn--primary" href="login.html">Plan Your
+                            Event</a><a class="btn btn--secondary" href="#team">Meet the Team</a></div>
+                    <div class="ab-hero__meta" style="--i:4">
+                        <div><strong data-count="2011" data-plain>2011</strong><span>Year founded</span></div>
+                        <div><strong data-count="3">3</strong><span>Grand halls</span></div>
+                        <div><strong data-count="1200">1,200</strong><span>Guests capacity</span></div>
+                    </div>
+                </div>
+                <div class="ab-collage">
+                    <div class="ab-collage__main"><img
+                            src="https://i.pinimg.com/1200x/d8/73/27/d87327ec41d5de62fe9e27cb6d601195.jpg"
+                            alt="Grand ballroom with chandeliers set for a wedding" width="1000" height="1200"></div>
+                    <div class="ab-collage__small"><img
+                            src="https://i.pinimg.com/1200x/83/19/67/8319678143d503aabe8efe2c9308c4fc.jpg"
+                            alt="Floral centrepieces on a reception table" width="600" height="600"></div>
+                    <div class="ab-float">
+                        <svg class="icon">
+                            <use href="#i-heart" />
+                        </svg>
+                        <p><strong>1,200+</strong><span>events hosted with love</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Our Story -->
+        <section class="section" id="story" aria-labelledby="story-title">
+            <div class="container">
+                <div class="split">
+                    <div class="story__media" data-reveal>
+                        <div class="frame story__big"><img
+                                src="https://i.pinimg.com/1200x/c3/db/0f/c3db0f4983e9c550b3a2b6166f83c620.jpg"
+                                alt="Banquet tables laid for an elegant dinner" width="1000" height="1250"
+                                loading="lazy"></div>
+                        <div class="frame story__small"><img
+                                src="https://i.pinimg.com/1200x/56/34/50/563450647dbbdfe0ff70bf66525ec89f.jpg"
+                                alt="Event hall with warm stage lighting" width="600" height="600" loading="lazy">
+                        </div>
+                    </div>
+                    <div data-reveal style="--i:2">
+                        <span class="eyebrow">Our Story</span>
+                        <h2 class="title" id="story-title">Born from a love of <em>bringing people together</em></h2>
+                        <p class="lead">Aurelia Banquets opened in 2011 with a single room and a simple promise: treat
+                            every celebration as if it were our own. Fifteen years on, that promise still guides every
+                            tour, tasting and last dance.</p>
+                        <p class="lead">Today three halls, an in-house kitchen and a close-knit events team host
+                            everything from 40-person birthdays to 1,200-guest galas, always with the same attention to
+                            detail.</p>
+                        <blockquote class="quote">A great venue disappears into the background. What stays with your
+                            guests is the feeling.<cite>Meera Kapoor, Founder</cite></blockquote>
+                        <div class="btn-row"><a class="btn btn--secondary" href="halls.html">Explore Our Halls</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Mission, Vision & Values -->
+        <section class="section section--alt" aria-labelledby="mv-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">Mission &amp; Values</span>
+                    <h2 class="title" id="mv-title">What we do, and <em>what we stand for</em></h2>
+                    <p class="lead">Every decision, from the menu to the lighting, is guided by the same principles.
+                    </p>
+                </div>
+                <div class="mv">
+                    <div class="rv" data-reveal style="--i:0">
+                        <article class="mv__panel mv__panel--navy">
+                            <svg class="icon mv__icon">
+                                <use href="#i-heart" />
+                            </svg>
+                            <h3>Our Mission</h3>
+                            <p>To give every host a stress-free path to a beautiful celebration, with honest pricing
+                                and warm, personal service.</p>
+                            <ul class="ticks">
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>One coordinator from tour to teardown</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Clear, all-inclusive quotes</li>
+                            </ul>
+                        </article>
+                    </div>
+                    <div class="rv" data-reveal style="--i:1">
+                        <article class="mv__panel mv__panel--gold">
+                            <svg class="icon mv__icon">
+                                <use href="#i-star" />
+                            </svg>
+                            <h3>Our Vision</h3>
+                            <p>To be the most trusted celebration venue in the region, known for craft, consistency
+                                and heartfelt hospitality.</p>
+                            <ul class="ticks">
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Spaces that evolve with every trend</li>
+                                <li><svg class="icon">
+                                        <use href="#i-check" />
+                                    </svg>Sustainable, locally sourced menus</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+                <h3 class="vals__title" data-reveal>Our core values</h3>
+                <div class="vals">
+                    <div class="rv" data-reveal style="--i:0">
+                        <article class="val"><span class="val__num">01</span>
+                            <h4>Hospitality first</h4>
+                            <p>Every guest is welcomed like family.</p>
+                        </article>
+                    </div>
+                    <div class="rv" data-reveal style="--i:1">
+                        <article class="val"><span class="val__num">02</span>
+                            <h4>Craft in detail</h4>
+                            <p>We sweat the small things so you never have to.</p>
+                        </article>
+                    </div>
+                    <div class="rv" data-reveal style="--i:2">
+                        <article class="val"><span class="val__num">03</span>
+                            <h4>Honest partnership</h4>
+                            <p>Transparent pricing and straight answers, always.</p>
+                        </article>
+                    </div>
+                    <div class="rv" data-reveal style="--i:3">
+                        <article class="val"><span class="val__num">04</span>
+                            <h4>Joy, every time</h4>
+                            <p>Your happiest day deserves our full attention.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Journey timeline -->
+        <section class="section" aria-labelledby="tl-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">Our Journey</span>
+                    <h2 class="title" id="tl-title">Milestones that <em>shaped us</em></h2>
+                    <p class="lead">From one small room to a venue families return to for generations.</p>
+                </div>
+                <ol class="tl">
+                    <li class="tl__item" data-reveal>
+                        <div class="tl__card"><span class="card__badge">2011</span>
+                            <h3>We open our doors</h3>
+                            <p>The Pearl Room welcomes its first guests with a 60-seat birthday dinner.</p>
+                        </div>
+                    </li>
+                    <li class="tl__item" data-reveal>
+                        <div class="tl__card"><span class="card__badge">2014</span>
+                            <h3>The Garnet Hall &amp; our kitchen</h3>
+                            <p>A mid-sized hall with stage joins the family, along with our own in-house kitchen.</p>
+                        </div>
+                    </li>
+                    <li class="tl__item" data-reveal>
+                        <div class="tl__card"><span class="card__badge">2018</span>
+                            <h3>The Aurelia Grand unveiled</h3>
+                            <p>Our flagship ballroom opens with crystal chandeliers and room for 1,200 guests.</p>
+                        </div>
+                    </li>
+                    <li class="tl__item" data-reveal>
+                        <div class="tl__card"><span class="card__badge">2021</span>
+                            <h3>Booking goes online</h3>
+                            <p>Live availability and a client dashboard make planning simple from any device.</p>
+                        </div>
+                    </li>
+                    <li class="tl__item" data-reveal>
+                        <div class="tl__card"><span class="card__badge">2026</span>
+                            <h3>1,200 events and counting</h3>
+                            <p>Fifteen years in, we still greet every host with the same promise.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 5. Team -->
+        <section class="section section--alt" id="team" aria-labelledby="team-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">The Team</span>
+                    <h2 class="title" id="team-title">The people behind <em>your perfect day</em></h2>
+                    <p class="lead">A passionate crew of planners, chefs and hosts who treat your event as their own.
+                    </p>
+                </div>
+                <div class="team">
+                    <div class="rv" data-reveal style="--i:0">
+                        <article class="card member">
+                            <div class="card__img"><img
+                                    src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80"
+                                    alt="Portrait of Meera Kapoor, founder" width="700" height="875"
+                                    loading="lazy"><span class="card__badge">Founder</span>
+                                <div class="member__social"><a href="#" aria-label="Meera on Instagram"><svg
+                                            class="icon">
+                                            <use href="#i-ig" />
+                                        </svg></a><a href="#" aria-label="Email Meera"><svg class="icon">
+                                            <use href="#i-mail" />
+                                        </svg></a></div>
+                            </div>
+                            <div class="card__body">
+                                <h3>Meera Kapoor</h3>
+                                <p>Started Aurelia with one room and a big idea about hospitality.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="rv" data-reveal style="--i:1">
+                        <article class="card member">
+                            <div class="card__img"><img
+                                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80"
+                                    alt="Portrait of Daniel Reyes, executive chef" width="700" height="875"
+                                    loading="lazy"><span class="card__badge">Executive Chef</span>
+                                <div class="member__social"><a href="#" aria-label="Daniel on Instagram"><svg
+                                            class="icon">
+                                            <use href="#i-ig" />
+                                        </svg></a><a href="#" aria-label="Email Daniel"><svg class="icon">
+                                            <use href="#i-mail" />
+                                        </svg></a></div>
+                            </div>
+                            <div class="card__body">
+                                <h3>Daniel Reyes</h3>
+                                <p>Leads our kitchen with multi-cuisine menus built on fresh, local produce.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="rv" data-reveal style="--i:2">
+                        <article class="card member">
+                            <div class="card__img"><img
+                                    src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80"
+                                    alt="Portrait of Anika Sharma, head of events" width="700" height="875"
+                                    loading="lazy"><span class="card__badge">Head of Events</span>
+                                <div class="member__social"><a href="#" aria-label="Anika on Instagram"><svg
+                                            class="icon">
+                                            <use href="#i-ig" />
+                                        </svg></a><a href="#" aria-label="Email Anika"><svg class="icon">
+                                            <use href="#i-mail" />
+                                        </svg></a></div>
+                            </div>
+                            <div class="card__body">
+                                <h3>Anika Sharma</h3>
+                                <p>Turns your ideas into a run-of-show that flows from welcome to farewell.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="rv" data-reveal style="--i:3">
+                        <article class="card member">
+                            <div class="card__img"><img
+                                    src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=700&q=80"
+                                    alt="Portrait of Omar Haddad, guest experience manager" width="700" height="875"
+                                    loading="lazy"><span class="card__badge">Guest Experience</span>
+                                <div class="member__social"><a href="#" aria-label="Omar on Instagram"><svg
+                                            class="icon">
+                                            <use href="#i-ig" />
+                                        </svg></a><a href="#" aria-label="Email Omar"><svg class="icon">
+                                            <use href="#i-mail" />
+                                        </svg></a></div>
+                            </div>
+                            <div class="card__body">
+                                <h3>Omar Haddad</h3>
+                                <p>Makes sure every guest is greeted, seated and looked after on the day.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Why choose us (accordion) -->
+        <section class="section" aria-labelledby="why-title">
+            <div class="container">
+                <div class="split">
+                    <div class="why__media" data-reveal>
+                        <div class="frame"><img
+                                src="https://i.pinimg.com/1200x/11/12/74/11127414e61f5403dc9c15ff1fb364a6.jpg"
+                                alt="Celebration setup with balloons and warm lighting" width="1000" height="1100"
+                                loading="lazy"></div>
+                        <div class="why__card">
+                            <strong>Free venue tour</strong>
+                            <span>Every day, 9am–9pm</span>
+                        </div>
+                    </div>
+                    <div data-reveal style="--i:2">
+                        <span class="eyebrow">Why Aurelia</span>
+                        <h2 class="title" id="why-title">What sets us <em>apart</em></h2>
+                        <p class="lead">Beautiful rooms are easy to find. These are the reasons hosts come back.</p>
+                        <div class="acc">
+                            <details name="why" open>
+                                <summary>In-house kitchen &amp; catering<svg class="icon">
+                                        <use href="#i-chev" />
+                                    </svg></summary>
+                                <p class="acc__body">Our own chefs prepare every dish on site, so menus are fresh,
+                                    flexible and tasted by you before the big day.</p>
+                            </details>
+                            <details name="why">
+                                <summary>One dedicated coordinator<svg class="icon">
+                                        <use href="#i-chev" />
+                                    </svg></summary>
+                                <p class="acc__body">You get a single point of contact from your first tour to the
+                                    final goodbye, with no chasing and no surprises.</p>
+                            </details>
+                            <details name="why">
+                                <summary>Transparent, all-inclusive pricing<svg class="icon">
+                                        <use href="#i-chev" />
+                                    </svg></summary>
+                                <p class="acc__body">Venue hire, tables, linen and coordination are included in every
+                                    package, and add-ons are priced clearly up front.</p>
+                            </details>
+                            <details name="why">
+                                <summary>Layouts for any guest list<svg class="icon">
+                                        <use href="#i-chev" />
+                                    </svg></summary>
+                                <p class="acc__body">Three halls and flexible seating let us fit anything from an
+                                    intimate dinner to a 1,200-guest gala without losing warmth.</p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Visit CTA -->
+        <section class="section section--alt" aria-labelledby="visit-title">
+            <div class="container">
+                <div class="visit" data-reveal>
+                    <div class="visit__copy">
+                        <span class="eyebrow">Visit Us</span>
+                        <h2 class="title" id="visit-title">Walk the rooms, <em>meet the team</em></h2>
+                        <p class="lead">The best way to feel Aurelia is to stand in it. Book a private tour and we
+                            will show you every hall, taste the menu and sketch your day together.</p>
+                        <div class="btn-row"><a class="btn btn--primary" href="login.html">Schedule a Private Tour</a><a
+                                class="btn btn--secondary" href="tel:+000000000000">Call Our Team</a></div>
+                    </div>
+                    <ul class="visit__list">
+                        <li class="visit__item"><span class="visit__ico"><svg class="icon">
+                                    <use href="#i-pin" />
+                                </svg></span><span><strong>Address</strong>12 Grand Avenue, Your City</span></li>
+                        <li class="visit__item"><span class="visit__ico"><svg class="icon">
+                                    <use href="#i-phone" />
+                                </svg></span><span><strong>Phone</strong><a href="tel:+000000000000">+00 000 000
+                                    0000</a></span></li>
+                        <li class="visit__item"><span class="visit__ico"><svg class="icon">
+                                    <use href="#i-mail" />
+                                </svg></span><span><strong>Email</strong><a
+                                    href="mailto:hello@aurelia-banquets.example">hello@aurelia-banquets.example</a></span>
+                        </li>
+                        <li class="visit__item"><span class="visit__ico"><svg class="icon">
+                                    <use href="#i-clock" />
+                                </svg></span><span><strong>Hours</strong>Open daily · 9am–9pm</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div><a class="logo" href="index.html"><img class="logo__img" src="logo.png" alt="" width="400" height="324"><span class="logo__copy"><span>Aurelia <em>Banquets</em></span><small>Weddings · Events · Celebrations</small></span></a>
+                    <p>Elegant spaces, thoughtful details, and warm hospitality for the celebrations you will remember forever.</p>
+                    <div class="social"><a href="#" aria-label="Facebook"><svg class="icon">
+                                <use href="#i-fb" />
+                            </svg></a><a href="#" aria-label="Instagram"><svg class="icon">
+                                <use href="#i-ig" />
+                            </svg></a><a href="#" aria-label="YouTube"><svg class="icon">
+                                <use href="#i-yt" />
+                            </svg></a><a href="#" aria-label="X"><svg class="icon">
+                                <use href="#i-tw" />
+                            </svg></a></div>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="halls.html">Halls</a></li>
+                        <li><a href="service.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Our Halls</h3>
+                    <ul>
+                        <li><a href="halls.html">The Pearl Room</a></li>
+                        <li><a href="halls.html">The Garnet Hall</a></li>
+                        <li><a href="halls.html">The Aurelia Grand</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Get In Touch</h3>
+                    <ul>
+                        <li class="footer__contact"><span class="footer__contact-icon"><svg class="icon"><use href="#i-pin" /></svg></span><span>12 Grand Avenue,<br>Your City</span></li>
+                        <li class="footer__contact"><span class="footer__contact-icon"><svg class="icon"><use href="#i-phone" /></svg></span><a href="tel:+000000000000">+00 000 000 0000</a></li>
+                        <li class="footer__contact"><span class="footer__contact-icon"><svg class="icon"><use href="#i-mail" /></svg></span><a href="mailto:hello@aurelia-banquets.example">hello@aurelia-banquets.example</a></li>
+                        <li class="footer__hours">Open daily · 9am–9pm</li>
+                    </ul>
+                </div>
+                <div class="footer__invite">
+                    <h3>Start Planning</h3>
+                    <p>Make room for the moments that matter. Our events team is ready to help bring your celebration to life.</p>
+                    <a class="btn btn--primary" href="login.html">Plan Your Event <svg class="icon"><use href="#i-arrow" /></svg></a>
+                </div>
+            </div>
+            <div class="footer__bar"><span>© 2026 Aurelia Banquets. All rights reserved.</span>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms</a></li>
+                </ul>
+                <a class="footer__top" href="#top" aria-label="Back to top"><svg class="icon"><use href="#i-up" /></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="about.js"></script>
+</body>
+
+</html>

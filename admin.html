@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Admin Dashboard | Aurelia Banquets</title>
+    <meta name="description"
+        content="Aurelia Banquets admin dashboard: bookings, users, content, messages, reports and settings.">
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <script>try { var t = localStorage.getItem('theme'); document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.dir = localStorage.getItem('dir') || 'ltr'; } catch (e) { }</script>
+</head>
+
+<body class="dash" data-app="Aurelia Admin">
+    <a class="skip-link" href="#dash-main">Skip to content</a>
+
+    <div class="dash-shell">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar" aria-label="Admin Dashboard navigation">
+            <div class="sidebar__top">
+                <a class="logo" href="index.html" aria-label="Aurelia Banquets home"><svg class="icon">
+                        <use href="#i-logo" />
+                    </svg><span class="logo__copy"><span>Aurelia <em>Banquets</em></span><small>Admin
+                            Dashboard</small></span></a>
+                <button class="icon-btn sidebar__close" type="button" data-sidebar-close aria-label="Close menu"><svg
+                        class="icon">
+                        <use href="#i-x" />
+                    </svg></button>
+            </div>
+
+            <nav class="side-nav" aria-label="Admin sections">
+                <p class="side-nav__label">Menu</p>
+                <a class="side-nav__link" href="#overview" data-panel-link="overview"><svg class="icon">
+                        <use href="#i-grid" />
+                    </svg>Overview</a>
+                <a class="side-nav__link" href="#bookings" data-panel-link="bookings"><svg class="icon">
+                        <use href="#i-calendar" />
+                    </svg>Bookings<span class="side-nav__count" data-count="pending"></span></a>
+                <a class="side-nav__link" href="#users" data-panel-link="users"><svg class="icon">
+                        <use href="#i-users" />
+                    </svg>Users</a>
+                <a class="side-nav__link" href="#content" data-panel-link="content"><svg class="icon">
+                        <use href="#i-layers" />
+                    </svg>Content<span class="side-nav__count" data-count="drafts"></span></a>
+                <a class="side-nav__link" href="#messages" data-panel-link="messages"><svg class="icon">
+                        <use href="#i-mail" />
+                    </svg>Messages<span class="side-nav__count" data-count="unread"></span></a>
+                <a class="side-nav__link" href="#reports" data-panel-link="reports"><svg class="icon">
+                        <use href="#i-chart" />
+                    </svg>Reports</a>
+                <a class="side-nav__link" href="#settings" data-panel-link="settings"><svg class="icon">
+                        <use href="#i-gear" />
+                    </svg>Settings</a>
+            </nav>
+
+            <div class="sidebar__promo">
+                <svg class="icon">
+                    <use href="#i-star" />
+                </svg>
+                <strong>Peak season is here</strong>
+                <p>December weekends are filling fast. Review open dates before they go.</p>
+                <a class="btn btn--primary btn--sm" href="#overview">Check Availability</a>
+            </div>
+
+            <div class="sidebar__foot">
+                <button class="side-nav__link side-nav__link--logout" type="button" data-logout><svg class="icon">
+                        <use href="#i-logout" />
+                    </svg>Logout</button>
+            </div>
+        </aside>
+        <div class="sidebar-scrim" data-sidebar-close></div>
+
+        <div class="dash-body">
+            <!-- Topbar -->
+            <header class="topbar">
+                <button class="icon-btn topbar__menu" type="button" data-sidebar-open aria-label="Open menu"
+                    aria-controls="sidebar" aria-expanded="false"><svg class="icon">
+                        <use href="#i-menu" />
+                    </svg></button>
+                <div class="topbar__title">
+                    <h1 id="page-title">Overview</h1>
+                    <p id="page-sub">Admin Dashboard · Your venue at a glance</p>
+                </div>
+                <label class="search"><svg class="icon">
+                        <use href="#i-search" />
+                    </svg><span class="sr-only">Search</span><input type="search" placeholder="Search this section…"
+                        data-global-search data-search-target="bookings"></label>
+                <div class="topbar__tools">
+                    <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode"><svg
+                            class="icon theme-ico--moon">
+                            <use href="#i-moon" />
+                        </svg><svg class="icon theme-ico--sun">
+                            <use href="#i-sun" />
+                        </svg></button>
+                    <button class="icon-btn icon-btn--text" type="button" data-rtl-toggle
+                        aria-label="Toggle right-to-left layout">RTL</button>
+                    <div class="pop-wrap">
+                        <button class="icon-btn" type="button" data-popover aria-controls="notif-pop"
+                            aria-expanded="false" aria-label="Notifications"><svg class="icon">
+                                <use href="#i-bell" />
+                            </svg><span class="bell__dot" data-count="notifs"></span></button>
+                        <div class="popover" id="notif-pop" role="region" aria-label="Notifications">
+                            <div class="popover__head">
+                                <h2>Notifications</h2><button class="link-btn" type="button" data-notifs-read>Mark all
+                                    read</button>
+                            </div>
+                            <div class="notif-list" id="notif-list"></div>
+                        </div>
+                    </div>
+                    <div class="pop-wrap">
+                        <button class="profile-btn" type="button" data-popover aria-controls="profile-pop"
+                            aria-expanded="false" aria-label="Open profile menu">
+                            <span class="avatar avatar--sm">VJ</span>
+                            <span class="profile-btn__text"><strong>Vikram
+                                    Joshi</strong><small>Administrator</small></span>
+                            <svg class="icon profile-btn__chev">
+                                <use href="#i-chev" />
+                            </svg>
+                        </button>
+                        <div class="popover popover--menu" id="profile-pop" role="region" aria-label="Profile menu">
+                            <div class="menu__head"><span class="avatar">VJ</span><span><strong>Vikram
+                                        Joshi</strong><small>vikram@aurelia-banquets.example</small></span></div>
+                            <nav class="menu" aria-label="Account">
+                                <a class="menu__item" href="#settings"><svg class="icon">
+                                        <use href="#i-gear" />
+                                    </svg>Venue Settings</a>
+                                <a class="menu__item" href="#messages"><svg class="icon">
+                                        <use href="#i-mail" />
+                                    </svg>Inbox</a>
+                                <a class="menu__item" href="dashboard.html"><svg class="icon">
+                                        <use href="#i-user" />
+                                    </svg>Switch to User Dashboard</a>
+                                <a class="menu__item" href="index.html" target="_blank" rel="noopener"><svg
+                                        class="icon">
+                                        <use href="#i-home" />
+                                    </svg>View Website</a>
+                                <button class="menu__item menu__item--danger" type="button" data-logout><svg
+                                        class="icon">
+                                        <use href="#i-logout" />
+                                    </svg>Logout</button>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="dash-main" id="dash-main">
+
+                <!-- Overview / statistics -->
+                <section class="panel" id="overview" data-panel data-title="Overview"
+                    data-subtitle="Admin Dashboard · Your venue at a glance" aria-labelledby="a-ov">
+                    <div class="greet">
+                        <div>
+                            <span class="eyebrow">Admin Dashboard</span>
+                            <h2 id="a-ov"><span data-greeting>Welcome back</span>, <em>Vikram</em></h2>
+                            <p data-admin-summary>Here is how Aurelia Banquets is doing today.</p>
+                            <p class="greet__date" data-today></p>
+                        </div>
+                        <button class="btn btn--primary" type="button" data-add-booking><svg class="icon">
+                                <use href="#i-plus" />
+                            </svg>Add New Booking</button>
+                    </div>
+
+                    <div class="kpis" id="admin-kpis"></div>
+
+                    <div class="cols cols--2-1">
+                        <div class="box">
+                            <div class="box__head">
+                                <div>
+                                    <h3>Revenue</h3>
+                                    <p>Last 6 months, all halls</p>
+                                </div><a class="link-arrow" href="#reports">Full report <svg class="icon">
+                                        <use href="#i-arrow" />
+                                    </svg></a>
+                            </div>
+                            <div id="ov-revenue"></div>
+                        </div>
+                        <div class="box">
+                            <div class="box__head">
+                                <div>
+                                    <h3>Upcoming events</h3>
+                                    <p>Next four on the calendar</p>
+                                </div><a class="link-arrow" href="#bookings">All <svg class="icon">
+                                        <use href="#i-arrow" />
+                                    </svg></a>
+                            </div>
+                            <div class="list" id="ov-upcoming"></div>
+                        </div>
+                    </div>
+
+                    <div class="cols cols--1-1">
+                        <div class="box">
+                            <div class="box__head">
+                                <div>
+                                    <h3>Availability</h3>
+                                    <p>Tap a date to see its booking</p>
+                                </div>
+                                <label class="sr-only" for="cal-hall">Hall</label>
+                                <select class="select" id="cal-hall" style="inline-size:auto">
+                                    <option value="all">All halls</option>
+                                    <option>The Pearl Room</option>
+                                    <option>The Garnet Hall</option>
+                                    <option>The Aurelia Grand</option>
+                                </select>
+                            </div>
+                            <div id="ov-calendar"></div>
+                            <p class="legend" aria-label="Calendar legend"><span><i
+                                        class="dot dot--ok"></i>Available</span><span><i
+                                        class="dot dot--bad"></i>Booked</span><span><i
+                                        class="dot dot--warn"></i>Pending</span></p>
+                        </div>
+                        <div class="box">
+                            <div class="box__head">
+                                <div>
+                                    <h3>Pending approvals</h3>
+                                    <p>Approve or decline new requests</p>
+                                </div><a class="link-arrow" href="#bookings">Manage <svg class="icon">
+                                        <use href="#i-arrow" />
+                                    </svg></a>
+                            </div>
+                            <div class="list" id="ov-pending" aria-live="polite"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Bookings -->
+                <section class="panel" id="bookings" data-panel data-title="Bookings"
+                    data-subtitle="Approve, track and export every booking" aria-labelledby="a-bk" hidden>
+                    <div class="panel__head">
+                        <div><span class="eyebrow">Orders</span>
+                            <h2 id="a-bk">Bookings</h2>
+                            <p>Approve requests, track payments and export records.</p>
+                        </div>
+                        <div class="btn-row">
+                            <button class="btn btn--secondary" type="button" data-export-bookings><svg class="icon">
+                                    <use href="#i-download" />
+                                </svg>Export CSV</button>
+                            <button class="btn btn--primary" type="button" data-add-booking><svg class="icon">
+                                    <use href="#i-plus" />
+                                </svg>Add Booking</button>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="toolbar">
+                            <div class="chips" role="group" aria-label="Filter by status" data-status-filter>
+                                <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+                                <button class="chip" type="button" data-filter="pending"
+                                    aria-pressed="false">Pending</button>
+                                <button class="chip" type="button" data-filter="confirmed"
+                                    aria-pressed="false">Confirmed</button>
+                                <button class="chip" type="button" data-filter="completed"
+                                    aria-pressed="false">Completed</button>
+                                <button class="chip" type="button" data-filter="cancelled"
+                                    aria-pressed="false">Cancelled</button>
+                            </div>
+                        </div>
+                        <div class="toolbar">
+                            <input class="input" type="search" placeholder="Search client, email, ID or hall"
+                                aria-label="Search bookings" data-search>
+                            <label class="sr-only" for="bk-hall">Hall</label>
+                            <select class="select" id="bk-hall">
+                                <option value="all">All halls</option>
+                                <option>The Pearl Room</option>
+                                <option>The Garnet Hall</option>
+                                <option>The Aurelia Grand</option>
+                            </select>
+                            <span class="count-note" id="bookings-count" aria-live="polite"></span>
+                        </div>
+                        <div class="table-wrap">
+                            <table class="dtable">
+                                <caption class="sr-only">Bookings</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">ID</th>
+                                        <th scope="col">Client</th>
+                                        <th scope="col">Event</th>
+                                        <th scope="col">Date</th>
+                                        <th scope="col" class="num">Guests</th>
+                                        <th scope="col" class="num">Amount</th>
+                                        <th scope="col">Status</th>
+                                        <th scope="col"><span class="sr-only">Actions</span></th>
+                                    </tr>
+                                </thead>
+                                <tbody id="bookings-body"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Users -->
+                <section class="panel" id="users" data-panel data-title="Users"
+                    data-subtitle="Clients, coordinators and admins" aria-labelledby="a-us" hidden>
+                    <div class="panel__head">
+                        <div><span class="eyebrow">People</span>
+                            <h2 id="a-us">User management</h2>
+                            <p>Clients, coordinators and admins with access to the platform.</p>
+                        </div>
+                        <button class="btn btn--primary" type="button" data-add-user><svg class="icon">
+                                <use href="#i-plus" />
+                            </svg>Add User</button>
+                    </div>
+                    <div class="box">
+                        <div class="toolbar">
+                            <input class="input" type="search" placeholder="Search name or email"
+                                aria-label="Search users" data-search>
+                            <label class="sr-only" for="user-role">Role</label>
+                            <select class="select" id="user-role">
+                                <option value="all">All roles</option>
+                                <option>Client</option>
+                                <option>Coordinator</option>
+                                <option>Admin</option>
+                            </select>
+                            <label class="sr-only" for="user-status">Status</label>
+                            <select class="select" id="user-status">
+                                <option value="all">Any status</option>
+                                <option value="active">Active</option>
+                                <option value="suspended">Suspended</option>
+                            </select>
+                            <span class="count-note" id="users-count" aria-live="polite"></span>
+                        </div>
+                        <div class="table-wrap">
+                            <table class="dtable">
+                                <caption class="sr-only">Users</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">User</th>
+                                        <th scope="col">Role</th>
+                                        <th scope="col" class="num">Bookings</th>
+                                        <th scope="col">Joined</th>
+                                        <th scope="col">Status</th>
+                                        <th scope="col"><span class="sr-only">Actions</span></th>
+                                    </tr>
+                                </thead>
+                                <tbody id="users-body"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Content -->
+                <section class="panel" id="content" data-panel data-title="Content"
+                    data-subtitle="Halls, packages and testimonials on the website" aria-labelledby="a-ct" hidden>
+                    <div class="panel__head">
+                        <div><span class="eyebrow">Website</span>
+                            <h2 id="a-ct">Content management</h2>
+                            <p>Edit halls, packages and testimonials shown on the website.</p>
+                        </div>
+                        <button class="btn btn--primary" type="button" data-add-content><svg class="icon">
+                                <use href="#i-plus" />
+                            </svg>Add Content</button>
+                    </div>
+                    <div class="box">
+                        <div class="toolbar">
+                            <div class="chips" role="group" aria-label="Filter by type" data-content-filter>
+                                <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+                                <button class="chip" type="button" data-filter="Hall"
+                                    aria-pressed="false">Halls</button>
+                                <button class="chip" type="button" data-filter="Package"
+                                    aria-pressed="false">Packages</button>
+                                <button class="chip" type="button" data-filter="Testimonial"
+                                    aria-pressed="false">Testimonials</button>
+                            </div>
+                            <input class="input" type="search" placeholder="Search content" aria-label="Search content"
+                                data-search>
+                        </div>
+                        <div class="table-wrap">
+                            <table class="dtable">
+                                <caption class="sr-only">Website content</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Item</th>
+                                        <th scope="col">Type</th>
+                                        <th scope="col" class="num">Price</th>
+                                        <th scope="col">Updated</th>
+                                        <th scope="col">Status</th>
+                                        <th scope="col"><span class="sr-only">Actions</span></th>
+                                    </tr>
+                                </thead>
+                                <tbody id="content-body"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Messages / notifications -->
+                <section class="panel" id="messages" data-panel data-title="Messages"
+                    data-subtitle="Enquiries and system notifications" aria-labelledby="a-ms" hidden>
+                    <div class="panel__head">
+                        <div><span class="eyebrow">Inbox</span>
+                            <h2 id="a-ms">Messages &amp; notifications</h2>
+                            <p>Enquiries from the contact form and system alerts.</p>
+                        </div>
+                        <div class="chips" role="group" aria-label="Show" data-msg-tabs>
+                            <button class="chip" type="button" data-filter="inbox" aria-pressed="true">Inbox</button>
+                            <button class="chip" type="button" data-filter="notifs"
+                                aria-pressed="false">Notifications</button>
+                        </div>
+                    </div>
+                    <div class="inbox" id="msg-inbox">
+                        <div class="inbox__list">
+                            <div class="inbox__search"><input class="input" type="search" placeholder="Search messages"
+                                    aria-label="Search messages" data-search></div>
+                            <div id="msg-list" aria-label="Messages"></div>
+                        </div>
+                        <div class="inbox__pane" id="msg-pane"></div>
+                    </div>
+                    <div class="box" id="msg-notifs" hidden>
+                        <div class="box__head">
+                            <div>
+                                <h3>All notifications</h3>
+                                <p>Bookings, payments and reviews</p>
+                            </div><button class="link-btn" type="button" data-notifs-read>Mark all read</button>
+                        </div>
+                        <div class="notif-list notif-list--page" id="notif-page-list"></div>
+                    </div>
+                </section>
+
+                <!-- Reports -->
+                <section class="panel" id="reports" data-panel data-title="Reports"
+                    data-subtitle="Revenue, demand and hall utilisation" aria-labelledby="a-rp" hidden>
+                    <div class="panel__head">
+                        <div><span class="eyebrow">Analytics</span>
+                            <h2 id="a-rp">Reports &amp; analytics</h2>
+                            <p>Revenue, demand by event type and hall utilisation.</p>
+                        </div>
+                        <div class="btn-row">
+                            <label class="sr-only" for="rep-range">Date range</label>
+                            <select class="select" id="rep-range" style="inline-size:auto">
+                                <option value="6">Last 6 months</option>
+                                <option value="12" selected>Last 12 months</option>
+                            </select>
+                            <button class="btn btn--primary" type="button" data-export-report><svg class="icon">
+                                    <use href="#i-download" />
+                                </svg>Export CSV</button>
+                        </div>
+                    </div>
+                    <div class="stats-row" id="rep-summary"></div>
+                    <div class="cols cols--2-1">
+                        <div class="box">
+                            <div class="box__head">
+                                <div>
+                                    <h3>Monthly revenue</h3>
+                                    <p>Hover a bar for the exact figure</p>
+                                </div>
+                            </div>
+                            <div id="rep-revenue"></div>
+                        </div>
+                        <div class="box">
+                            <div class="box__head">
+                                <div>
+                                    <h3>Bookings by event type</h3>
+                                    <p>Share of all bookings</p>
+                                </div>
+                            </div>
+                            <div id="rep-mix"></div>
+                        </div>
+                    </div>
+                    <div class="cols cols--1-2 cols--start">
+                        <div class="box">
+                            <div class="box__head">
+                                <div>
+                                    <h3>Hall utilisation</h3>
+                                    <p>Share of available dates booked</p>
+                                </div>
+                            </div>
+                            <div class="hbars" id="rep-util"></div>
+                        </div>
+                        <div class="box">
+                            <div class="box__head">
+                                <div>
+                                    <h3>Monthly breakdown</h3>
+                                    <p>Table view of the charts</p>
+                                </div>
+                            </div>
+                            <div class="table-wrap">
+                                <table class="dtable dtable--compact">
+                                    <caption class="sr-only">Monthly breakdown</caption>
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Month</th>
+                                            <th scope="col" class="num">Bookings</th>
+                                            <th scope="col" class="num">Revenue</th>
+                                            <th scope="col" class="num">Avg booking</th>
+                                            <th scope="col" class="num">Occupancy</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="rep-body"></tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Settings / configuration -->
+                <section class="panel" id="settings" data-panel data-title="Settings"
+                    data-subtitle="Venue details, booking rules and platform" aria-labelledby="a-st" hidden>
+                    <div class="panel__head">
+                        <div><span class="eyebrow">Configuration</span>
+                            <h2 id="a-st">Settings</h2>
+                            <p>Venue details, booking rules and platform preferences.</p>
+                        </div>
+                    </div>
+                    <div class="cols cols--1-1">
+                        <form class="box" id="venue-form" novalidate>
+                            <div class="box__head">
+                                <div>
+                                    <h3>Venue profile</h3>
+                                    <p>Shown on the website and invoices</p>
+                                </div>
+                            </div>
+                            <div class="form-grid">
+                                <div class="field field--full"><label for="v-name">Venue name</label><input
+                                        class="input" id="v-name" name="name"><span class="field__error"></span></div>
+                                <div class="field"><label for="v-email">Email</label><input class="input" id="v-email"
+                                        name="email" type="email"><span class="field__error"></span></div>
+                                <div class="field"><label for="v-phone">Phone</label><input class="input" id="v-phone"
+                                        name="phone" type="tel"><span class="field__error"></span></div>
+                                <div class="field field--full"><label for="v-address">Address</label><input
+                                        class="input" id="v-address" name="address"><span class="field__error"></span>
+                                </div>
+                            </div>
+                            <div class="form-actions"><button class="btn btn--primary" type="submit">Save Venue</button>
+                            </div>
+                        </form>
+                        <form class="box" id="rules-form" novalidate>
+                            <div class="box__head">
+                                <div>
+                                    <h3>Booking rules</h3>
+                                    <p>Applied to new online bookings</p>
+                                </div>
+                            </div>
+                            <div class="form-grid">
+                                <div class="field"><label for="r-adv">Minimum notice (days)</label><input class="input"
+                                        id="r-adv" name="advance" type="number" min="0" max="365"><span
+                                        class="field__error"></span></div>
+                                <div class="field"><label for="r-dep">Deposit (%)</label><input class="input" id="r-dep"
+                                        name="deposit" type="number" min="0" max="100"><span
+                                        class="field__error"></span></div>
+                                <div class="field"><label for="r-max">Maximum guests</label><input class="input"
+                                        id="r-max" name="maxGuests" type="number" min="10" max="5000"><span
+                                        class="field__error"></span></div>
+                                <div class="field"><label for="r-hrs">Opening hours</label><input class="input"
+                                        id="r-hrs" name="hours"><span class="field__error"></span></div>
+                            </div>
+                            <div class="form-actions"><button class="btn btn--primary" type="submit">Save Rules</button>
+                            </div>
+                        </form>
+                        <div class="box">
+                            <div class="box__head">
+                                <div>
+                                    <h3>Platform</h3>
+                                    <p>Changes save automatically</p>
+                                </div>
+                            </div>
+                            <div class="switch-row">
+                                <div><strong>Online booking</strong><small>Let clients reserve dates from the
+                                        website</small></div><label class="switch"><input type="checkbox"
+                                        data-pref="online" aria-label="Online booking"><span></span></label>
+                            </div>
+                            <div class="switch-row">
+                                <div><strong>Auto-confirm paid deposits</strong><small>Skip manual approval once the
+                                        deposit is paid</small></div><label class="switch"><input type="checkbox"
+                                        data-pref="autoConfirm"
+                                        aria-label="Auto-confirm paid deposits"><span></span></label>
+                            </div>
+                            <div class="switch-row">
+                                <div><strong>Email alerts</strong><small>New bookings, payments and enquiries</small>
+                                </div><label class="switch"><input type="checkbox" data-pref="emailAlerts"
+                                        aria-label="Email alerts"><span></span></label>
+                            </div>
+                            <div class="switch-row">
+                                <div><strong>SMS alerts</strong><small>Urgent changes on event days</small></div><label
+                                    class="switch"><input type="checkbox" data-pref="smsAlerts"
+                                        aria-label="SMS alerts"><span></span></label>
+                            </div>
+                            <div class="switch-row">
+                                <div><strong>Maintenance mode</strong><small>Show a holding page to website
+                                        visitors</small></div><label class="switch"><input type="checkbox"
+                                        data-pref="maintenance" aria-label="Maintenance mode"><span></span></label>
+                            </div>
+                        </div>
+                        <div class="box box--danger">
+                            <div class="box__head">
+                                <div>
+                                    <h3>Demo data</h3>
+                                    <p>Reset all bookings, users, content and messages on this browser.</p>
+                                </div>
+                                <button class="btn btn--danger btn--sm" type="button" data-reset-demo><svg class="icon">
+                                        <use href="#i-refresh" />
+                                    </svg>Reset</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="dashboard-core.js"></script>
+    <script src="admin-dashboard.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Gallery | Aurelia Banquets | Weddings, Receptions & Event Photos</title>
+    <meta name="description"
+        content="Browse the Aurelia Banquets gallery: real weddings, receptions, corporate galas and birthdays hosted in our grand halls. Book a free venue tour.">
+    <link rel="canonical" href="https://www.example.com/gallery.html">
+    <meta property="og:title" content="Gallery | Aurelia Banquets">
+    <meta property="og:description" content="Moments we've had the joy to host.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1200">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="gallery.css">
+</head>
+
+<body>
+    <!-- Icon sprite -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="i-logo" viewBox="0 0 24 24">
+                <path d="M3 18h18M5 18V9l3.5 3L12 5l3.5 7L19 9v9" />
+            </symbol>
+            <symbol id="i-moon" viewBox="0 0 24 24">
+                <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+            </symbol>
+            <symbol id="i-rtl" viewBox="0 0 24 24">
+                <path d="M4 7h15m-4-4 4 4-4 4M20 17H5m4-4-4 4 4 4" />
+            </symbol>
+            <symbol id="i-menu" viewBox="0 0 24 24">
+                <path d="M4 6h16M4 12h16M4 18h16" />
+            </symbol>
+            <symbol id="i-x" viewBox="0 0 24 24">
+                <path d="M6 6l12 12M18 6L6 18" />
+            </symbol>
+            <symbol id="i-chev" viewBox="0 0 24 24">
+                <path d="m6 9 6 6 6-6" />
+            </symbol>
+            <symbol id="i-arrow" viewBox="0 0 24 24">
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+            </symbol>
+            <symbol id="i-left" viewBox="0 0 24 24">
+                <path d="m15 6-6 6 6 6" />
+            </symbol>
+            <symbol id="i-right" viewBox="0 0 24 24">
+                <path d="m9 6 6 6-6 6" />
+            </symbol>
+            <symbol id="i-check" viewBox="0 0 24 24">
+                <path d="m5 12 5 5 9-10" />
+            </symbol>
+            <symbol id="i-star" viewBox="0 0 24 24">
+                <path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" />
+            </symbol>
+            <symbol id="i-car" viewBox="0 0 24 24">
+                <path d="M5 16v-5l2-5h10l2 5v5M3 16h18M7.5 13h.01M16.5 13h.01" />
+            </symbol>
+            <symbol id="i-food" viewBox="0 0 24 24">
+                <path d="M6 3v8M10 3v8M6 7h4M8 11v10M17 3c-2 2-2 6 0 8v10" />
+            </symbol>
+            <symbol id="i-heart" viewBox="0 0 24 24">
+                <path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z" />
+            </symbol>
+            <symbol id="i-zap" viewBox="0 0 24 24">
+                <path d="M13 2 4 14h7l-1 8 9-12h-7z" />
+            </symbol>
+            <symbol id="i-flower" viewBox="0 0 24 24">
+                <path d="M12 22v-9M12 13a4 4 0 0 1-4-6 4 4 0 0 1 8 0 4 4 0 0 1-4 6z" />
+            </symbol>
+            <symbol id="i-music" viewBox="0 0 24 24">
+                <path d="M9 18V5l12-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM21 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
+            </symbol>
+            <symbol id="i-camera" viewBox="0 0 24 24">
+                <path d="M4 8h3l2-3h6l2 3h3v11H4zM12 17a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z" />
+            </symbol>
+            <symbol id="i-key" viewBox="0 0 24 24">
+                <path d="M15 9a4 4 0 1 0-3.5 4L11 15H9v2H7v2H4v-3l7.5-7.5M16 7h.01" />
+            </symbol>
+            <symbol id="i-fb" viewBox="0 0 24 24">
+                <path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z" />
+            </symbol>
+            <symbol id="i-ig" viewBox="0 0 24 24">
+                <rect x="4" y="4" width="16" height="16" rx="5" />
+                <circle cx="12" cy="12" r="3.5" />
+                <path d="M17 7h.01" />
+            </symbol>
+            <symbol id="i-yt" viewBox="0 0 24 24">
+                <rect x="3" y="6" width="18" height="12" rx="4" />
+                <path d="m10 9 5 3-5 3z" />
+            </symbol>
+            <symbol id="i-tw" viewBox="0 0 24 24">
+                <path d="M4 4l16 16M20 4 4 20" />
+            </symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z" />
+                <circle cx="12" cy="10" r="2.5" />
+            </symbol>
+            <symbol id="i-phone" viewBox="0 0 24 24">
+                <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.8 2.1z" />
+            </symbol>
+            <symbol id="i-mail" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+            </symbol>
+            <symbol id="i-up" viewBox="0 0 24 24">
+                <path d="M12 19V5m-7 7 7-7 7 7" />
+            </symbol>
+        </defs>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header (same as home; "Gallery" is the current page) -->
+    <header class="header" id="top">
+        <div class="container header__inner">
+            <a class="logo" href="index.html" aria-label="Aurelia Banquets home"><img class="logo__img" src="logo.png" alt="" width="400" height="324"><span class="logo__copy"><span>Aurelia <em>Banquets</em></span><small>Weddings · Events · Celebrations</small></span></a>
+            <nav class="nav" aria-label="Main">
+                <div class="dropdown">
+                    <button class="nav__link" aria-expanded="false" aria-haspopup="true">Home <svg class="icon">
+                            <use href="#i-chev" />
+                        </svg></button>
+                    <div class="dropdown__menu">
+                        <a class="dropdown__item" href="index.html">Home 1 – Classic</a>
+                        <a class="dropdown__item" href="home-2.html">Home 2 – Premium</a>
+                    </div>
+                </div>
+                <a class="nav__link" href="about.html">About</a>
+                <a class="nav__link" href="halls.html">Halls</a>
+                <a class="nav__link" href="packages.html">Packages</a>
+                <a class="nav__link" href="service.html">Services</a>
+                <a class="nav__link nav__link--current" href="gallery.html" aria-current="page">Gallery</a>
+                <a class="nav__link" href="contact.html">Contact</a>
+                <a class="nav__link" href="dashboard.html">Dashboard</a>
+            </nav>
+            <div class="header__tools">
+                <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode"><svg class="icon">
+                        <use href="#i-moon" />
+                    </svg></button>
+                <button class="icon-btn" data-rtl-toggle aria-label="Toggle right-to-left layout"><svg class="icon">
+                        <use href="#i-rtl" />
+                    </svg></button>
+                <a class="btn btn--primary header__cta" href="login.html">Login</a>
+                <button class="icon-btn burger" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="mobile-menu"><svg class="icon icon--open">
+                        <use href="#i-menu" />
+                    </svg><svg class="icon icon--close">
+                        <use href="#i-x" />
+                    </svg></button>
+            </div>
+        </div>
+        <nav class="mobile" id="mobile-menu" aria-label="Mobile">
+            <button class="mobile__acc" aria-expanded="false">Home <svg class="icon">
+                    <use href="#i-chev" />
+                </svg></button>
+            <div class="mobile__sub"><a href="index.html">Home 1 – Classic</a><a
+                    href="home-2.html">Home 2 – Premium</a></div>
+            <a href="about.html">About</a><a href="halls.html">Halls</a><a href="packages.html">Packages</a><a
+                href="service.html">Services</a><a href="gallery.html" aria-current="page">Gallery</a><a href="contact.html">Contact</a><a
+                href="dashboard.html">Dashboard</a>
+            <a class="btn btn--primary" href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- 1. Hero: centered copy + rising arch filmstrip -->
+        <section class="ghero" aria-labelledby="g-hero-title">
+            <div class="ghero__copy">
+                <span class="eyebrow" style="--i:0">Gallery</span>
+                <h1 class="title" id="g-hero-title" style="--i:1">Every celebration, <em>framed forever</em></h1>
+                <p class="lead" style="--i:2">Step inside Aurelia Banquets through the moments we've had the joy to
+                    host: weddings, galas, birthdays and more.</p>
+                <div class="btn-row btn-row--center" style="--i:3"><a class="btn btn--primary"
+                        href="#gallery">Browse the Gallery</a><a class="btn btn--secondary"
+                        href="login.html">Book a Tour</a></div>
+            </div>
+            <div class="ghero__strip">
+                <figure class="gpanel" style="--i:0"><img
+                        src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=700&h=1050&q=80"
+                        alt="Wedding rings resting on a bridal bouquet" width="700" height="1050"></figure>
+                <figure class="gpanel" style="--i:1"><img
+                        src="https://i.pinimg.com/1200x/04/1b/a0/041ba0cbc45786f8b7e4d062cbe06924.jpg"
+                        alt="Wedding ceremony chairs arranged along a flower-lined aisle" width="700" height="1050">
+                </figure>
+                <figure class="gpanel" style="--i:2"><img
+                        src="https://i.pinimg.com/1200x/f4/4b/50/f44b5044a8be95102dd4aa98e7ce3904.jpg"
+                        alt="Bride and groom celebrating their wedding" width="700" height="1050"></figure>
+                <figure class="gpanel" style="--i:3"><img
+                        src="https://i.pinimg.com/1200x/13/2d/e1/132de13ae89f60b55e616a6982274c01.jpg"
+                        alt="Elegant table décor with candles and greenery" width="700" height="1050"></figure>
+            </div>
+        </section>
+
+        <!-- 2. Filterable gallery + lightbox -->
+        <section class="section" id="gallery" aria-labelledby="gal-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">The Collection</span>
+                    <h2 class="title" id="gal-title">Browse our <em>favourite moments</em></h2>
+                    <p class="lead">Filter by occasion and tap any photo to view it full size.</p>
+                </div>
+                <div class="gfilter" role="group" aria-label="Filter photos by occasion" data-reveal>
+                    <button type="button" data-filter="all" aria-pressed="true">All</button>
+                    <button type="button" data-filter="wedding" aria-pressed="false">Weddings</button>
+                    <button type="button" data-filter="reception" aria-pressed="false">Receptions</button>
+                    <button type="button" data-filter="corporate" aria-pressed="false">Corporate</button>
+                    <button type="button" data-filter="birthday" aria-pressed="false">Birthdays</button>
+                    <button type="button" data-filter="decor" aria-pressed="false">Décor</button>
+                </div>
+                <p class="sr" id="gg-status" role="status" aria-live="polite"></p>
+                <div class="gg" data-reveal>
+                    <button class="gitem" type="button" data-cat="wedding"
+                        data-full="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1600&q=80"
+                        aria-label="Open photo: Bride and groom on their wedding day">
+                        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=800&q=75"
+                            alt="Bride and groom on their wedding day" width="800" height="1000" loading="lazy">
+                        <span class="card__badge">Wedding</span>
+                        <span class="gitem__cap">Bride and groom on their wedding day<svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                    <button class="gitem" type="button" data-cat="reception"
+                        data-full="https://images.unsplash.com/photo-1522413452208-996ff3f3e740?auto=format&fit=crop&w=1600&q=80"
+                        aria-label="Open photo: Reception tables glowing with candlelight">
+                        <img src="https://images.unsplash.com/photo-1522413452208-996ff3f3e740?auto=format&fit=crop&w=800&q=75"
+                            alt="Reception tables glowing with candlelight" width="800" height="600" loading="lazy">
+                        <span class="card__badge">Reception</span>
+                        <span class="gitem__cap">Reception tables glowing with candlelight<svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                    <button class="gitem" type="button" data-cat="corporate"
+                        data-full="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1600&q=80"
+                        aria-label="Open photo: Corporate conference in a modern hall">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=75"
+                            alt="Corporate conference in a modern hall" width="800" height="600" loading="lazy">
+                        <span class="card__badge">Corporate</span>
+                        <span class="gitem__cap">Corporate conference in a modern hall<svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                    <button class="gitem" type="button" data-cat="birthday"
+                        data-full="https://i.pinimg.com/1200x/bd/64/33/bd64334778bc549dea03e0505e11f8af.jpg"
+                        aria-label="Open photo: Birthday celebration with confetti">
+                        <img src="https://i.pinimg.com/1200x/bd/64/33/bd64334778bc549dea03e0505e11f8af.jpg"
+                            alt="Birthday celebration with confetti" width="1200" height="600" loading="lazy">
+                        <span class="card__badge">Birthday</span>
+                        <span class="gitem__cap">Birthday celebration with confetti<svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                    <button class="gitem" type="button" data-cat="decor"
+                        data-full="https://i.pinimg.com/1200x/54/61/1e/54611ef4e6785b27c5c33bc7d1c195fd.jpg"
+                        aria-label="Open photo: Elegant table décor with candles and greenery">
+                        <img src="https://i.pinimg.com/1200x/54/61/1e/54611ef4e6785b27c5c33bc7d1c195fd.jpg"
+                            alt="Elegant table décor with candles and greenery" width="800" height="1000"
+                            loading="lazy">
+                        <span class="card__badge">Décor</span>
+                        <span class="gitem__cap">Elegant table décor with candles and greenery<svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                    <button class="gitem" type="button" data-cat="wedding"
+                        data-full="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=1600&q=80"
+                        aria-label="Open photo: Wedding ceremony seating with floral arrangements">
+                        <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=800&q=75"
+                            alt="Wedding ceremony seating with floral arrangements" width="800" height="600"
+                            loading="lazy">
+                        <span class="card__badge">Wedding</span>
+                        <span class="gitem__cap">Wedding ceremony seating with florals<svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                    <button class="gitem" type="button" data-cat="reception"
+                        data-full="https://images.unsplash.com/photo-1481162854517-d9e353af153d?auto=format&fit=crop&w=1600&q=80"
+                        aria-label="Open photo: Guests raising a toast at a reception">
+                        <img src="https://images.unsplash.com/photo-1481162854517-d9e353af153d?auto=format&fit=crop&w=800&q=75"
+                            alt="Guests raising a toast at a reception" width="800" height="600" loading="lazy">
+                        <span class="card__badge">Reception</span>
+                        <span class="gitem__cap">Guests raising a toast at a reception<svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                    <button class="gitem" type="button" data-cat="birthday"
+                        data-full="https://i.pinimg.com/1200x/d3/c6/85/d3c685a3a83aaaeeba2827db450da23e.jpg"
+                        aria-label="Open photo: Friends celebrating together at a party">
+                        <img src="https://i.pinimg.com/1200x/d3/c6/85/d3c685a3a83aaaeeba2827db450da23e.jpg"
+                            alt="Friends celebrating together at a party" width="800" height="600" loading="lazy">
+                        <span class="card__badge">Birthday</span>
+                        <span class="gitem__cap">Friends celebrating together at a party<svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                    <button class="gitem" type="button" data-cat="corporate"
+                        data-full="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1600&q=80"
+                        aria-label="Open photo: Guests gathered at an evening corporate event">
+                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=75"
+                            alt="Guests gathered at an evening corporate event" width="800" height="600" loading="lazy">
+                        <span class="card__badge">Corporate</span>
+                        <span class="gitem__cap">Guests gathered at an evening corporate event<svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Browse by occasion -->
+        <section class="section section--alt" aria-labelledby="occ-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">By Occasion</span>
+                    <h2 class="title" id="occ-title">Every kind of <em>special day</em></h2>
+                    <p class="lead">Jump straight to the photos that match the event you're planning.</p>
+                </div>
+                <div class="occ-grid">
+                    <button class="occ" type="button" data-goto="wedding" data-reveal style="--i:0">
+                        <svg class="icon"><use href="#i-heart" /></svg>
+                        <h3>Weddings</h3>
+                        <p>Ceremonies, mandaps and grand entrances.</p>
+                        <span class="occ__count" data-cat-count="wedding"></span>
+                        <span class="occ__go">View photos <svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                    <button class="occ" type="button" data-goto="reception" data-reveal style="--i:1">
+                        <svg class="icon"><use href="#i-star" /></svg>
+                        <h3>Receptions</h3>
+                        <p>Dinners, toasts and dance floors.</p>
+                        <span class="occ__count" data-cat-count="reception"></span>
+                        <span class="occ__go">View photos <svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                    <button class="occ" type="button" data-goto="corporate" data-reveal style="--i:2">
+                        <svg class="icon"><use href="#i-zap" /></svg>
+                        <h3>Corporate</h3>
+                        <p>Galas, conferences and product launches.</p>
+                        <span class="occ__count" data-cat-count="corporate"></span>
+                        <span class="occ__go">View photos <svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                    <button class="occ" type="button" data-goto="birthday" data-reveal style="--i:3">
+                        <svg class="icon"><use href="#i-music" /></svg>
+                        <h3>Birthdays</h3>
+                        <p>Milestones, surprises and big parties.</p>
+                        <span class="occ__count" data-cat-count="birthday"></span>
+                        <span class="occ__go">View photos <svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                    <button class="occ" type="button" data-goto="decor" data-reveal style="--i:4">
+                        <svg class="icon"><use href="#i-flower" /></svg>
+                        <h3>Décor</h3>
+                        <p>Florals, centrepieces and table styling.</p>
+                        <span class="occ__count" data-cat-count="decor"></span>
+                        <span class="occ__go">View photos <svg class="icon"><use href="#i-arrow" /></svg></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Featured event story -->
+        <section class="section" aria-labelledby="story-title">
+            <div class="container">
+                <div class="split">
+                    <div class="story__media" data-reveal>
+                        <div class="story__img">
+                            <img src="https://images.unsplash.com/photo-1460978812857-470ed1c77af0?auto=format&fit=crop&w=1000&q=80"
+                                alt="A couple's wedding reception in a softly lit ballroom" width="1000" height="1250"
+                                loading="lazy">
+                        </div>
+                        <span class="card__badge">Featured event</span>
+                        <figure class="story__quote">
+                            <blockquote>From the first tour to the last dance, every detail felt effortless.</blockquote>
+                            <figcaption>Priya &amp; Arjun</figcaption>
+                        </figure>
+                    </div>
+                    <div data-reveal style="--i:2">
+                        <span class="eyebrow">Featured Story</span>
+                        <h2 class="title" id="story-title">Priya &amp; Arjun's <em>wedding celebration</em></h2>
+                        <p class="lead">Three hundred and twenty guests, an ivory-and-gold palette and a dance floor
+                            that never emptied. Here's how the day came together.</p>
+                        <dl class="facts">
+                            <div><dt>Venue</dt><dd>The Garnet Hall</dd></div>
+                            <div><dt>Guests</dt><dd>320</dd></div>
+                            <div><dt>Package</dt><dd>Platinum</dd></div>
+                            <div><dt>Style</dt><dd>Ivory &amp; Gold</dd></div>
+                        </dl>
+                        <div class="btn-row"><a class="btn btn--primary" href="login.html">Book a Similar Day</a><a
+                                class="btn btn--secondary" href="halls.html">View Halls</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Décor themes (tabs) -->
+        <section class="section section--alt" id="themes" aria-labelledby="th-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">Décor Themes</span>
+                    <h2 class="title" id="th-title">Find a look that <em>feels like you</em></h2>
+                    <p class="lead">Six signature styles our design team is known for. Mix, match or make your own.
+                    </p>
+                </div>
+                <div class="themes" data-reveal>
+                    <div class="theme-tabs" role="tablist" aria-label="Décor themes" aria-orientation="vertical">
+                        <button class="theme-tab" role="tab" id="tt-1" aria-controls="tp-1" aria-selected="true"><span class="theme-tab__n">01</span><span><strong>Ivory &amp; Gold</strong><small>Timeless, warm and classic</small></span></button>
+                        <button class="theme-tab" role="tab" id="tt-2" aria-controls="tp-2" aria-selected="false" tabindex="-1"><span class="theme-tab__n">02</span><span><strong>Garden Blush</strong><small>Soft florals and fresh greenery</small></span></button>
+                        <button class="theme-tab" role="tab" id="tt-3" aria-controls="tp-3" aria-selected="false" tabindex="-1"><span class="theme-tab__n">03</span><span><strong>Midnight Luxe</strong><small>Deep navy and candlelight</small></span></button>
+                        <button class="theme-tab" role="tab" id="tt-4" aria-controls="tp-4" aria-selected="false" tabindex="-1"><span class="theme-tab__n">04</span><span><strong>Sage &amp; Greenery</strong><small>Natural textures and soft greens</small></span></button>
+                        <button class="theme-tab" role="tab" id="tt-5" aria-controls="tp-5" aria-selected="false" tabindex="-1"><span class="theme-tab__n">05</span><span><strong>Candlelit Aisle</strong><small>Romantic florals and warm light</small></span></button>
+                        <button class="theme-tab" role="tab" id="tt-6" aria-controls="tp-6" aria-selected="false" tabindex="-1"><span class="theme-tab__n">06</span><span><strong>Golden Hour Tables</strong><small>Amber tones and glowing candles</small></span></button>
+                    </div>
+                    <div class="theme-stage">
+                        <article class="theme-panel" role="tabpanel" id="tp-1" aria-labelledby="tt-1">
+                            <div class="theme-panel__img"><img
+                                    src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=1200&q=80"
+                                    alt="Ivory and gold wedding arch with soft natural light" width="1200" height="800"
+                                    loading="lazy"></div>
+                            <div class="theme-panel__body">
+                                <h3>Ivory &amp; Gold</h3>
+                                <p>Crisp linen, warm metallics and candlelit tables for a look that never dates.</p>
+                                <ul class="swatches" aria-label="Palette">
+                                    <li style="--c:#FAF6EC"><span class="sr">Ivory</span></li>
+                                    <li style="--c:#F1D08A"><span class="sr">Soft gold</span></li>
+                                    <li style="--c:#C9A24B"><span class="sr">Antique gold</span></li>
+                                    <li style="--c:#132742"><span class="sr">Navy</span></li>
+                                </ul>
+                                <ul class="ticks">
+                                    <li><svg class="icon"><use href="#i-check" /></svg>Gold-rimmed tableware</li>
+                                    <li><svg class="icon"><use href="#i-check" /></svg>Taper candles &amp; crystal</li>
+                                </ul>
+                            </div>
+                        </article>
+                        <article class="theme-panel" role="tabpanel" id="tp-2" aria-labelledby="tt-2" hidden>
+                            <div class="theme-panel__img"><img
+                                    src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=1200&q=80"
+                                    alt="Blush pink and green floral wedding styling" width="1200" height="800"
+                                    loading="lazy"></div>
+                            <div class="theme-panel__body">
+                                <h3>Garden Blush</h3>
+                                <p>Overflowing florals, soft pinks and trailing greenery for a romantic, airy mood.</p>
+                                <ul class="swatches" aria-label="Palette">
+                                    <li style="--c:#F9E4E4"><span class="sr">Blush</span></li>
+                                    <li style="--c:#E8B4B8"><span class="sr">Rose</span></li>
+                                    <li style="--c:#9DB89A"><span class="sr">Sage</span></li>
+                                    <li style="--c:#FFFFFF"><span class="sr">White</span></li>
+                                </ul>
+                                <ul class="ticks">
+                                    <li><svg class="icon"><use href="#i-check" /></svg>Fresh seasonal florals</li>
+                                    <li><svg class="icon"><use href="#i-check" /></svg>Floral stage &amp; aisle</li>
+                                </ul>
+                            </div>
+                        </article>
+                        <article class="theme-panel" role="tabpanel" id="tp-3" aria-labelledby="tt-3" hidden>
+                            <div class="theme-panel__img"><img
+                                    src="https://images.unsplash.com/photo-1525268323446-0505b6fe7778?auto=format&fit=crop&w=1200&q=80"
+                                    alt="Dark moody reception styling lit by candles" width="1200" height="800"
+                                    loading="lazy"></div>
+                            <div class="theme-panel__body">
+                                <h3>Midnight Luxe</h3>
+                                <p>Deep navy drapes, mirror finishes and golden candlelight for a dramatic evening.</p>
+                                <ul class="swatches" aria-label="Palette">
+                                    <li style="--c:#132742"><span class="sr">Midnight navy</span></li>
+                                    <li style="--c:#1F3A5F"><span class="sr">Steel blue</span></li>
+                                    <li style="--c:#F1D08A"><span class="sr">Candle gold</span></li>
+                                    <li style="--c:#0B0D12"><span class="sr">Black</span></li>
+                                </ul>
+                                <ul class="ticks">
+                                    <li><svg class="icon"><use href="#i-check" /></svg>LED uplighting</li>
+                                    <li><svg class="icon"><use href="#i-check" /></svg>Mirrored centrepieces</li>
+                                </ul>
+                            </div>
+                        </article>
+                        <article class="theme-panel" role="tabpanel" id="tp-4" aria-labelledby="tt-4" hidden>
+                            <div class="theme-panel__img"><img
+                                    src="https://i.pinimg.com/1200x/0c/92/82/0c9282f4aab0f3be9bfe6fccab6009b9.jpg"
+                                    alt="Sage greenery and candlelit reception table décor" width="1200" height="800"
+                                    loading="lazy"></div>
+                            <div class="theme-panel__body">
+                                <h3>Sage &amp; Greenery</h3>
+                                <p>Soft sage foliage, natural textures and warm ivory create a relaxed garden-inspired setting.</p>
+                                <ul class="swatches" aria-label="Palette">
+                                    <li style="--c:#A8B59A"><span class="sr">Sage</span></li>
+                                    <li style="--c:#D8D0BA"><span class="sr">Stone</span></li>
+                                    <li style="--c:#F5F0E6"><span class="sr">Ivory</span></li>
+                                    <li style="--c:#806F58"><span class="sr">Natural wood</span></li>
+                                </ul>
+                                <ul class="ticks">
+                                    <li><svg class="icon"><use href="#i-check" /></svg>Fresh greenery</li>
+                                    <li><svg class="icon"><use href="#i-check" /></svg>Natural linen &amp; wood</li>
+                                </ul>
+                            </div>
+                        </article>
+                        <article class="theme-panel" role="tabpanel" id="tp-5" aria-labelledby="tt-5" hidden>
+                            <div class="theme-panel__img"><img
+                                    src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1200&q=80"
+                                    alt="Flower-lined ceremony aisle with rows of chairs" width="1200" height="800"
+                                    loading="lazy"></div>
+                            <div class="theme-panel__body">
+                                <h3>Candlelit Aisle</h3>
+                                <p>A flower-lined aisle, soft ivory details and a warm glow set the scene for a romantic ceremony.</p>
+                                <ul class="swatches" aria-label="Palette">
+                                    <li style="--c:#F8F3E9"><span class="sr">Ivory</span></li>
+                                    <li style="--c:#E7C8C5"><span class="sr">Blush</span></li>
+                                    <li style="--c:#D9B66F"><span class="sr">Champagne</span></li>
+                                    <li style="--c:#9E7657"><span class="sr">Warm brown</span></li>
+                                </ul>
+                                <ul class="ticks">
+                                    <li><svg class="icon"><use href="#i-check" /></svg>Flower-lined aisle</li>
+                                    <li><svg class="icon"><use href="#i-check" /></svg>Soft ceremony lighting</li>
+                                </ul>
+                            </div>
+                        </article>
+                        <article class="theme-panel" role="tabpanel" id="tp-6" aria-labelledby="tt-6" hidden>
+                            <div class="theme-panel__img"><img
+                                    src="https://images.unsplash.com/photo-1522413452208-996ff3f3e740?auto=format&fit=crop&w=1200&q=80"
+                                    alt="Reception tables glowing with candlelight" width="1200" height="800"
+                                    loading="lazy"></div>
+                            <div class="theme-panel__body">
+                                <h3>Golden Hour Tables</h3>
+                                <p>Amber accents, gleaming table details and candlelight bring a warm, intimate feel to dinner.</p>
+                                <ul class="swatches" aria-label="Palette">
+                                    <li style="--c:#C77D45"><span class="sr">Amber</span></li>
+                                    <li style="--c:#F0D8B0"><span class="sr">Honey</span></li>
+                                    <li style="--c:#F8F1E5"><span class="sr">Cream</span></li>
+                                    <li style="--c:#704F3A"><span class="sr">Bronze</span></li>
+                                </ul>
+                                <ul class="ticks">
+                                    <li><svg class="icon"><use href="#i-check" /></svg>Candlelit tables</li>
+                                    <li><svg class="icon"><use href="#i-check" /></svg>Warm metallic accents</li>
+                                </ul>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Behind the scenes -->
+        <section class="section" aria-labelledby="bts-title">
+            <div class="container">
+                <div class="head head--center" data-reveal><span class="eyebrow">Behind The Scenes</span>
+                    <h2 class="title" id="bts-title">Crafted in <em>three quiet acts</em></h2>
+                    <p class="lead">The care you see on the day starts long before the doors open.</p>
+                </div>
+                <div class="bts">
+                    <figure class="bts__item bts__item--lg" data-reveal style="--i:0">
+                        <div class="bts__img"><img
+                                src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1200&q=80"
+                                alt="Chefs preparing dishes in a busy professional kitchen" width="1200" height="1000"
+                                loading="lazy"></div>
+                        <figcaption><span class="bts__num">01</span>
+                            <h3>The kitchen</h3>
+                            <p>Our chefs prepare every menu fresh, in-house, hours before service.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="bts__item" data-reveal style="--i:1">
+                        <div class="bts__img"><img
+                                src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80"
+                                alt="Elegant dining room being prepared before guests arrive" width="900" height="600"
+                                loading="lazy"></div>
+                        <figcaption><span class="bts__num">02</span>
+                            <h3>The room</h3>
+                            <p>Tables, lighting and décor are dressed and tested before arrival.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="bts__item" data-reveal style="--i:2">
+                        <div class="bts__img"><img
+                                src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80"
+                                alt="A beautifully plated gourmet course" width="900" height="600" loading="lazy">
+                        </div>
+                        <figcaption><span class="bts__num">03</span>
+                            <h3>The plate</h3>
+                            <p>Each course leaves the pass looking as good as it tastes.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CTA: photo banner -->
+        <section class="section section--alt" aria-labelledby="gc-title">
+            <div class="container">
+                <div class="gcta" data-reveal>
+                    <span class="eyebrow">Moments worth celebrating</span>
+                    <h2 class="title" id="gc-title">Make your celebration <em>unforgettable</em></h2>
+                    <p class="lead">Explore the details, spaces and special moments that make every Aurelia event unique.</p>
+                    <div class="btn-row btn-row--center">
+                        <a class="btn btn--primary" href="#gallery">Explore the Gallery</a>
+                        <a class="btn btn--secondary" href="login.html">Plan Your Celebration</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (same as home) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div><a class="logo" href="index.html"><img class="logo__img" src="logo.png" alt="" width="400" height="324"><span class="logo__copy"><span>Aurelia <em>Banquets</em></span><small>Weddings · Events · Celebrations</small></span></a>
+                    <p>Elegant spaces, thoughtful details, and warm hospitality for the celebrations you will remember forever.</p>
+                    <div class="social"><a href="#" aria-label="Facebook"><svg class="icon">
+                                <use href="#i-fb" />
+                            </svg></a><a href="#" aria-label="Instagram"><svg class="icon">
+                                <use href="#i-ig" />
+                            </svg></a><a href="#" aria-label="YouTube"><svg class="icon">
+                                <use href="#i-yt" />
+                            </svg></a><a href="#" aria-label="X"><svg class="icon">
+                                <use href="#i-tw" />
+                            </svg></a></div>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="halls.html">Halls</a></li>
+                        <li><a href="service.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Our Halls</h3>
+                    <ul>
+                        <li><a href="halls.html">The Pearl Room</a></li>
+                        <li><a href="halls.html">The Garnet Hall</a></li>
+                        <li><a href="halls.html">The Aurelia Grand</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Get In Touch</h3>
+                    <ul>
+                        <li class="footer__contact"><span class="footer__contact-icon"><svg class="icon"><use href="#i-pin" /></svg></span><span>12 Grand Avenue,<br>Your City</span></li>
+                        <li class="footer__contact"><span class="footer__contact-icon"><svg class="icon"><use href="#i-phone" /></svg></span><a href="tel:+000000000000">+00 000 000 0000</a></li>
+                        <li class="footer__contact"><span class="footer__contact-icon"><svg class="icon"><use href="#i-mail" /></svg></span><a href="mailto:hello@aurelia-banquets.example">hello@aurelia-banquets.example</a></li>
+                        <li class="footer__hours">Open daily · 9am–9pm</li>
+                    </ul>
+                </div>
+                <div class="footer__invite">
+                    <h3>Start Planning</h3>
+                    <p>Make room for the moments that matter. Our events team is ready to help bring your celebration to life.</p>
+                    <a class="btn btn--primary" href="login.html">Plan Your Event <svg class="icon"><use href="#i-arrow" /></svg></a>
+                </div>
+            </div>
+            <div class="footer__bar"><span>© 2026 Aurelia Banquets. All rights reserved.</span>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms</a></li>
+                </ul>
+                <a class="footer__top" href="#top" aria-label="Back to top"><svg class="icon"><use href="#i-up" /></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gallery lightbox -->
+    <div class="glb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+        <button class="icon-btn glb__close" aria-label="Close"><svg class="icon">
+                <use href="#i-x" />
+            </svg></button>
+        <button class="icon-btn glb__prev" aria-label="Previous photo"><svg class="icon icon--flip">
+                <use href="#i-left" />
+            </svg></button>
+        <figure><img src="" alt="" width="1600" height="1067">
+            <figcaption><span class="glb__t"></span><span class="glb__n"></span></figcaption>
+        </figure>
+        <button class="icon-btn glb__next" aria-label="Next photo"><svg class="icon icon--flip">
+                <use href="#i-right" />
+            </svg></button>
+    </div>
+
+    <script src="index.js"></script>
+    <script src="gallery.js"></script>
+</body>
+
+</html>
