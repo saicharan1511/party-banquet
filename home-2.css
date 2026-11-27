@@ -633,13 +633,28 @@ button {
 }
 
 @media (max-width:38rem) {
+    :root {
+        --header-h: 68px
+    }
+
+    .header {
+        border-end-start-radius: 1.25rem;
+        border-end-end-radius: 1.25rem;
+        box-shadow: 0 6px 20px rgb(19 39 66/.08)
+    }
+
     .header__inner {
         gap: .4rem
     }
 
     .header .logo {
+        min-inline-size: 0;
         gap: .4rem;
         font-size: 1.12rem
+    }
+
+    .header .logo__copy>span {
+        white-space: nowrap
     }
 
     .header .logo .icon {
@@ -650,6 +665,87 @@ button {
 
     .header .logo__img {
         block-size: 2.6rem
+    }
+
+    .header .logo__copy small {
+        font-size: .43rem;
+        letter-spacing: .1em
+    }
+
+    .header__tools {
+        gap: .35rem
+    }
+
+    .header__cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding-inline: .8rem
+    }
+}
+
+@media (max-width:30rem) {
+    .header .container {
+        inline-size: calc(100% - 1rem)
+    }
+
+    .header .logo {
+        gap: .3rem;
+        font-size: .92rem
+    }
+
+    .header .logo__img {
+        block-size: 2rem
+    }
+
+    .header .logo__copy small {
+        display: none
+    }
+
+    .header__tools {
+        gap: .2rem
+    }
+
+    .header__tools .icon-btn {
+        inline-size: 2rem;
+        block-size: 2rem
+    }
+
+    .header__cta {
+        min-block-size: 2rem;
+        padding-inline: .45rem;
+        font-size: .82rem
+    }
+}
+
+@media (max-width:22rem) {
+    .header .logo__img {
+        display: none
+    }
+
+    .header .logo {
+        font-size: .82rem
+    }
+
+    .header .logo__copy,
+    .header .logo__copy>span {
+        min-inline-size: 0;
+        white-space: normal
+    }
+
+    .header__tools {
+        gap: .15rem
+    }
+
+    .header__tools .icon-btn {
+        inline-size: 1.75rem;
+        block-size: 1.75rem
+    }
+
+    .header__cta {
+        min-block-size: 1.75rem;
+        padding-inline: .35rem;
+        font-size: .75rem
     }
 }
 
@@ -1845,7 +1941,14 @@ button {
 
 @media (max-width:30rem) {
     .footer__grid {
-        grid-template-columns: 1fr
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem 1rem
+    }
+
+    .footer__grid>div:first-child,
+    .footer__grid>div:nth-child(4),
+    .footer__invite {
+        grid-column: 1 / -1
     }
 }
 

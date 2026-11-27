@@ -148,12 +148,9 @@ body.no-scroll {
     font-size: 1.25rem
 }
 
-.sidebar .logo .icon {
-    inline-size: 2.6rem;
+.sidebar .logo__img {
     block-size: 2.6rem;
-    padding: .5rem;
-    border-radius: 14px;
-    background: var(--d-tint)
+    flex: none
 }
 
 .side-nav {
